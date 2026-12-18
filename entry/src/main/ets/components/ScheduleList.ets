@@ -49,6 +49,7 @@ export struct ScheduleList {
   @Prop conflictIds: number[] = [];
   onToggle: (id: number, done: boolean) => void = () => {};
   onDelete: (id: number) => void = () => {};
+  onRemind: (item: ScheduleItem) => void = () => {};
 
   private groups(): ScheduleGroup[] {
     const now = new Date();
@@ -200,6 +201,15 @@ export struct ScheduleList {
       .alignItems(HorizontalAlign.Start)
       .layoutWeight(1)
       .margin({ left: 10 })
+
+      Text('提醒我')
+        .id('remind_' + algo.id)
+        .fontSize(12)
+        .fontColor('#1A73E8')
+        .padding({ left: 6, right: 4, top: 10, bottom: 10 })
+        .onClick(() => {
+          this.onRemind(this.originalOf(algo.id));
+        })
 
       Text('删除')
         .id('delete_' + algo.id)

@@ -7,6 +7,7 @@
 
 import { hilog } from '@kit.PerformanceAnalysisKit';
 import { router } from '@kit.ArkUI';
+import { common } from '@kit.AbilityKit';
 import {
   insertItems,
   queryAll,
@@ -34,6 +35,8 @@ import {
 } from '../common/ScheduleAlgo';
 import { ScheduleList } from '../components/ScheduleList';
 import { TimelineView } from '../components/TimelineView';
+import { notifySchedule, cancelSchedule, cancelAllOwned, NOTIFY_DENIED_TIP } from '../common/Notifier';
+import { NotifyItem } from '../common/NotifyFormat';
 
 const DOMAIN: number = 0x0000;
 const TAG: string = 'Index';
@@ -131,6 +134,21 @@ struct Index {
 
   onPageShow(): void {
     this.reloadCards();
+  }
+
+  aboutToDisappear(): void {
+    this.releaseNotifications();
+  }
+
+  private async releaseNotifications(): Promise<void> {
+    hilog.info(DOMAIN, TAG, '%{public}s', 'aboutToDisappear: releaseNotifications start');
+    try {
+      await cancelAllOwned();
+      hilog.info(DOMAIN, TAG, '%{public}s', 'aboutToDisappear: cancelAllOwned done');
+    } catch (error) {
+      const err = error as Error;
+      hilog.warn(DOMAIN, TAG, 'cancelAllOwned failed: %{public}s', err.message ?? '');
+    }
   }
 
   /* ---------------- 数据 ---------------- */
@@ -348,6 +366,14 @@ struct Index {
       hilog.error(DOMAIN, TAG, 'updateDone failed: %{public}s', err.message ?? '');
       this.toast('更新状态失败');
     }
+    if (done) {
+      try {
+        await cancelSchedule(id);
+      } catch (error) {
+        const err = error as Error;
+        hilog.warn(DOMAIN, TAG, 'cancelSchedule on done failed: %{public}s', err.message ?? '');
+      }
+    }
   }
 
   private async onDelete(id: number): Promise<void> {
@@ -359,6 +385,42 @@ struct Index {
       const err = error as Error;
       hilog.error(DOMAIN, TAG, 'deleteById failed: %{public}s', err.message ?? '');
       this.toast('删除失败');
+      return;
+    }
+    try {
+      await cancelSchedule(id);
+    } catch (error) {
+      const err = error as Error;
+      hilog.warn(DOMAIN, TAG, 'cancelSchedule on delete failed: %{public}s', err.message ?? '');
+    }
+  }
+
+  private async onRemind(item: ScheduleItem): Promise<void> {
+    if (item.id === undefined) {
+      this.toast('日程缺少 ID，无法提醒');
+      return;
+    }
+    try {
+      const ctx = getContext(this) as common.UIAbilityContext;
+      const notifyItem: NotifyItem = {
+        id: item.id,
+        title: item.title,
+        startTime: item.startTime,
+        endTime: item.endTime,
+        location: item.location
+      };
+      const ok = await notifySchedule(notifyItem, ctx);
+      if (ok) {
+        this.toast('提醒已发送');
+        hilog.info(DOMAIN, TAG, 'notify sent for item %{public}d', item.id);
+      } else {
+        this.toast(NOTIFY_DENIED_TIP);
+        hilog.warn(DOMAIN, TAG, 'notify denied for item %{public}d', item.id);
+      }
+    } catch (error) {
+      const err = error as Error;
+      hilog.error(DOMAIN, TAG, 'notifySchedule failed: %{public}s', err.message ?? '');
+      this.toast(NOTIFY_DENIED_TIP);
     }
   }
 
@@ -648,6 +710,9 @@ struct Index {
           },
           onDelete: (id: number) => {
             this.onDelete(id);
+          },
+          onRemind: (item: ScheduleItem) => {
+            this.onRemind(item);
           }
         })
           .id('result_list')

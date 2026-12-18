@@ -103,3 +103,13 @@ entry/src/test/                         Validator / LlmService / ScheduleAlgo / 
 - 单测：`hvigorw test --mode module -p module=entry@default -p product=default -p buildMode=debug`
 - 证据索引与测试报告：`tests.md`，原始输出与截图在 `artifacts/`。
 - 演示脚本：`demo.md`。
+
+## 9. 系统能力：本地通知 NotificationKit（权限申请 → 使用 → 释放）
+
+- 能力选型：仅使用 **NotificationKit 本地通知**（`common/Notifier.ets` 薄适配 `notificationManager`），不引入 `reminderAgentManager` / BackgroundTasksKit 后台代理提醒。
+- 权限申请：首次点击日程卡片「提醒我」时调用 `notificationManager.requestEnableNotification(ctx)` 弹出系统授权；已授权后 `isNotificationEnabled()` 为 true，不重复弹窗；拒绝/异常时返回 false 并 toast「未开启通知权限，请在系统设置中开启」，主流程不崩溃。
+- 正确使用：`common/NotifyFormat.ets` 生成标题=日程标题、正文含时间段的文案（今天/明天/MM-DD/时间未定 + 地点），通知 id = `100000 + itemId`，`wantAgent` 点击回到 `EntryAbility` 首页。
+- 正确释放：勾选完成或删除日程时取消对应通知；首页 `aboutToDisappear()` 中 `cancelAllOwned()` 仅取消本会话发布过的通知，不误清其它通知。
+- 权限声明：运行时授权，`module.json5` 仍仅声明 `ohos.permission.INTERNET`，无清单权限变更。
+- 零 Kit 拆分：`NotifyFormat.ets` 无任何 import，`Notifier.test.ets` 仅依赖 `NotifyFormat.ets`，保证本地 host 单测可运行。
+- 证据：`artifacts/stage8_report.md`、`stage8_test_output.txt`、`stage8_permission_dialog.png`、`stage8_notification_center.png`、`stage8_permission_denied.png`、`stage8_cancelled.png`。

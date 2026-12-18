@@ -1,0 +1,22 @@
+﻿== stage8 grep evidence (2026-12-18) ==
+
+== 1) module.json5 requestPermissions ==
+"requestPermissions": [
+"name": "ohos.permission.INTERNET"
+
+== 2) banned Kit import lines (exact) in entry/src/main/ets ==
+@kit\.(NaturalLanguageKit|IntentsKit|AgentFrameworkKit|DataAugmentationKit|CoreVisionKit|CoreSpeechKit|CalendarKit|FormKit|Distributed|BackgroundTasksKit)|@ohos\.(reminderAgent|reminderAgentManager|notification\.reminderAgent)
+(none) -- 注释中提及的 @kit.CalendarKit/@kit.FormKit/@kit.Distributed 仅为能力层说明，非 import
+
+== 3) stage8 new/modified files Kit imports ==
+entry\src\main\ets\common\Notifier.ets:8: import { notificationManager } from '@kit.NotificationKit';
+entry\src\main\ets\common\Notifier.ets:9: import { wantAgent, common, WantAgent } from '@kit.AbilityKit';
+entry\src\main\ets\pages\Index.ets:8: import { hilog } from '@kit.PerformanceAnalysisKit';
+entry\src\main\ets\pages\Index.ets:9: import { router } from '@kit.ArkUI';
+entry\src\main\ets\pages\Index.ets:10: import { common } from '@kit.AbilityKit';
+
+== 4) NotifyFormat.ets import count (expect 0) ==
+0 import line(s)
+
+== 5) Notifier.test.ets forbidden import count (expect 0) ==
+0 forbidden import line(s)

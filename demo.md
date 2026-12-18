@@ -43,7 +43,17 @@
    - 点「恢复快照」→ 二次确认弹窗（提示会覆盖当前全部数据）→ 确认后「恢复完成：当前库 9 条」。
    - 证据：`stage5_flow_07_export_json.jpeg`、`stage5_flow_08_snapshot.jpeg`、`stage5_flow_09_import_merge.jpeg`、`stage5_flow_10_restore_confirm.jpeg`、`stage5_flow_11_restore_done.jpeg`
 
+## 5–6 分钟：点亮提醒（本地通知）
+
+1. 首页列表任意卡片右侧点「提醒我」→ 首次出现系统通知授权弹窗 → 点「允许」→ toast「提醒已发送」，通知中心出现该日程通知（标题=日程标题，正文=时间段 + 地点）。
+   - 证据：`artifacts/stage8_permission_dialog.png`、`artifacts/stage8_notification_center.png`
+2. 若点「不允许」或系统已关闭通知 → toast「未开启通知权限，请在系统设置中开启」，应用不崩溃，列表/勾选/删除仍正常。
+   - 证据：`artifacts/stage8_permission_denied.png`
+3. 勾选该日程完成或删除 → 通知中心对应通知被取消（通知列表变「没有通知」）。
+   - 证据：`artifacts/stage8_cancelled.png`、`artifacts/stage8_layout_after_cancel.txt`
+4. 点击通知可回到 App 首页（wantAgent 指向 `EntryAbility`）。
+
 ## 收尾
 
 - 首页仍显示「已生成 9 条日程」，重启 App 数据不丢（preferences + relationalStore 持久化）。
-- 单测 88/88 通过，证据见 `artifacts/stage5_unit_final.txt` 与 `tests.md`。
+- 单测 122/122 通过（stage6 基线 104 + 阶段8 通知 18），证据见 `artifacts/stage8_test_output.txt` 与 `tests.md`。
