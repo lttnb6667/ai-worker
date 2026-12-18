@@ -5,6 +5,7 @@ import scheduleAlgoTest from './ScheduleAlgo.test';
 import migrationTest from './Migration.test';
 import goldenSetTest from './GoldenSet.test';
 import providerPresetsTest from './ProviderPresets.test';
+import notifierTest from './Notifier.test';
 
 export default function testsuite() {
   validatorTest();
@@ -14,4 +15,5 @@ export default function testsuite() {
   migrationTest();
   goldenSetTest();
   providerPresetsTest();
+  notifierTest();
 }

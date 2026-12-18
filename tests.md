@@ -174,3 +174,56 @@ Schema 变更规则：改字段类型/必填 → MAJOR；兼容新增 → MINOR�
 ### 9.5 阶段6 准出结论
 
 阶段6 计划用例 100% 执行，单测 **104/104** 通过（既有 88 例全部回归 + 新增 16 例）；P0/P1 无未关闭缺陷；冒烟链路（构建 → 安装启动 → 设置页厂商切换/模型下拉/启用备用）在 Mate 90 Pro 模拟器实测通过并留存真实截图；证据齐全。判定：**满足准出标准，阶段6 通过**。真实云端 402/余额不足联调按 ⚠️need-key 单列，不计入通过率。
+
+## 10. 阶段8 增量记录：本地通知提醒闭环（NotificationKit）
+
+### 10.1 变更范围
+
+- 新增 `entry/src/main/ets/common/NotifyFormat.ets`（零 Kit：`NotifyItem` / `NotifyContent` / `NotifierPort` / `NotifierCore` / 文案构建 / id 映射）。
+- 新增 `entry/src/main/ets/common/Notifier.ets`（仅 `@kit.NotificationKit` + `@kit.AbilityKit` 薄适配：`SystemNotifierPort` + `ensurePermission` / `notifySchedule` / `cancelSchedule` / `cancelAllOwned`）。
+- `components/ScheduleList.ets` 每条卡片新增「提醒我」按钮（`remind_<id>`）与 `onRemind` 回调。
+- `pages/Index.ets` 接线 `onRemind`（toast 提醒已发送 / 权限提示）、勾选完成与删除时取消对应通知、`aboutToDisappear()` 调 `cancelAllOwned()`。
+- 未改抽取/校验/存储表结构/列表分组/时间轴/冲突重排/厂商配置/迁移；`module.json5` 仍仅 `ohos.permission.INTERNET`（通知走运行时授权）；未引入 `reminderAgentManager` / BackgroundTasksKit。
+- PROMPT_VERSION 不变（v2.0.0）。
+
+### 10.2 用例执行统计
+
+| 项 | 数值 |
+| --- | --- |
+| 计划用例 | 18（S8-TC01~S8-TC18） |
+| 执行用例 | 18 |
+| 通过 | 18 |
+| 失败 | 0 |
+| blocked | 0 |
+| 全量单测 | 122/122 通过（stage6 基线 104 + 阶段8 18） |
+
+命令：`hvigorw test --mode module -p module=entry@default -p product=default -p buildMode=debug`（`DEVECO_SDK_HOME=D:/Huawei/DevEco Studio/sdk`）
+证据：`artifacts/stage8_test_output.txt`、`artifacts/stage8_test_result.txt`（`Tests run: 122, Failure: 0, Error: 0, Pass: 122`）。
+
+### 10.3 需求追溯矩阵
+
+| 需求 | 用例ID | 结果 | 证据文件 |
+| --- | --- | --- | --- |
+| 通知 id = 100000 + itemId 且不冲突 | S8-TC01、S8-TC02 | ✅pass | `artifacts/stage8_test_output.txt` |
+| 文案：今天 / 明天 / MM-DD / 缺 end / 缺 start / 地点可选 | S8-TC03~S8-TC08 | ✅pass | 同上 |
+| 权限：已启用不弹窗 / 未启用申请 / 拒绝与异常不抛 | S8-TC09~S8-TC11 | ✅pass | 同上 |
+| 权限被拒不发通知 | S8-TC12 | ✅pass | 同上 |
+| 发布一次、id/itemId/content 正确 | S8-TC13 | ✅pass | 同上 |
+| 发布异常吞错、缺 id 不发布 | S8-TC14、S8-TC15 | ✅pass | 同上 |
+| 取消映射 id | S8-TC16 | ✅pass | 同上 |
+| cancelAllOwned 仅取消已发布且可重复调用 | S8-TC17、S8-TC18 | ✅pass | 同上 |
+| 零 Kit 拆分 / 测试只依赖 NotifyFormat | grep | ✅pass | `artifacts/stage8_grep.txt` |
+| 构建成功、无被禁 Kit | build + grep | ✅pass | `artifacts/stage8_build_output3.txt`、`artifacts/stage8_grep.txt` |
+| 路径①允许：授权弹窗 → 通知送达 | UI 实测 | ✅pass | `stage8_permission_dialog.png`、`stage8_notification_center.png`、`stage8_layout_notification_center.txt` |
+| 点击通知回首页 | UI 实测 | ✅pass | `stage8_layout_after_click_notification.txt`（page_title 命中） |
+| 路径②拒绝：toast 提示且主流程正常 | UI 实测 | ✅pass | `stage8_permission_denied.png`、`stage8_layout_denied_toast.txt`、`stage8_layout_denied_done.txt` |
+| 路径③取消：勾选完成后通知消失 | UI 实测 | ✅pass | `stage8_cancelled.png`、`stage8_layout_after_cancel.txt`（“没有通知”） |
+
+### 10.4 未解决项与剩余风险
+
+- `aboutToDisappear()` 中 `cancelAllOwned()` 的销毁清理：代码与单测（S8-TC17/18）已覆盖；模拟器上用 `uitest uiInput keyEvent Back` 时应用仅退后台（页面未销毁），`aa force-stop` 直接杀进程不回调，故未能取得该分支的模拟器运行时日志。判定为 **⚠️ 环境限制（不影响三条路径门禁）**。证据：`artifacts/stage8_layout_release_after_exit.txt`。
+- 录屏：模拟器无 `screenrecord` 命令，按任务口径以操作前后真实 PNG + layout 断言 + hilog 替代，不据此判 blocked。
+
+### 10.5 阶段8 准出结论
+
+阶段8 计划用例 100% 执行，单测 **122/122** 通过；P0/P1 无未关闭缺陷；三条路径（允许 / 拒绝 / 取消）在 Mate 90 Pro 模拟器真实走通并留存 PNG 截图与 layout 断言；构建成功、无被禁 Kit、主流程未改。判定：**满足准出标准，阶段8 通过**。
