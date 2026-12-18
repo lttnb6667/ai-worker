@@ -2,15 +2,15 @@
   "string": [
     {
       "name": "module_desc",
-      "value": "module description"
+      "value": "智能日程：一句话记录日程，本地通知提醒"
     },
     {
       "name": "EntryAbility_desc",
-      "value": "description"
+      "value": "智能日程与本地提醒助手"
     },
     {
       "name": "EntryAbility_label",
-      "value": "label"
+      "value": "智能日程"
     }
   ]
 }
