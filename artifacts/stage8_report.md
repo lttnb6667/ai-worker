@@ -47,7 +47,7 @@
 | 通过率 | 18/18 = 100% |
 | 全量回归 | 122/122 通过（104 基线 + 18 新增） |
 
-原始输出：`artifacts/stage8_test_output.txt`、`artifacts/stage8_test_result.txt`（`Tests run: 122, Failure: 0, Error: 0, Pass: 122, Ignore: 0`）。
+原始输出：`artifacts/stage8_test_output.txt`、`artifacts/stage8_test_result.txt`（`Tests run: 122, Failure: 0, Error: 0, Pass: 122, Ignore: 0`）。合并后最终代码复跑：`artifacts/stage8_test_output_final.txt`（同样 122/122）。
 
 ## 6. 需求追溯矩阵
 
