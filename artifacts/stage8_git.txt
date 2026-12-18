@@ -1,0 +1,44 @@
+﻿== stage8 git evidence (2026-12-18) ==
+
+# git config --local --list
+core.repositoryformatversion=0
+core.filemode=false
+core.bare=false
+core.logallrefupdates=true
+core.symlinks=false
+core.ignorecase=true
+user.name=AiWorker Dev
+user.email=dev@aiworker.local
+
+# git log --oneline -3
+fdd0af2 merge: stage8 local notification (gates passed)
+9e5c953 feat(notify): local notification reminder loop with permission/use/release
+0715ff5 chore: freeze stage6 baseline (104 tests pass)
+
+# git tag
+stage6-baseline
+
+# git branch -a
+* master
+
+# merge commands executed
+git checkout master
+git merge --no-ff feat/local-notify -m "merge: stage8 local notification (gates passed)"
+git branch -d feat/local-notify
+# result: merge commit fdd0af2, branch feat/local-notify deleted (was 9e5c953)
+
+# ignored flow artifacts not tracked (expect no output below)
+
+# tracked stage8 evidence sample
+artifacts/stage8_after_click_home.png
+artifacts/stage8_build_output.txt
+artifacts/stage8_build_output2.txt
+artifacts/stage8_build_output3.txt
+artifacts/stage8_cancelled.png
+artifacts/stage8_grep.txt
+artifacts/stage8_home.png
+artifacts/stage8_layout_after_allow.txt
+artifacts/stage8_layout_after_cancel.txt
+artifacts/stage8_layout_after_click_notification.txt
+
+# git status --short
