@@ -1,0 +1,56 @@
+﻿[0,0,1280,2832]
+  Text#page_title [70,192,407,290] "智能日程"
+  Text#date_header [70,304,563,357] "2026年12月17日 星期四"
+  Text#settings_entry [1055,225,1210,324] "设置" clickable
+  Row#conflict_banner [0,385,1280,490]
+    Text [70,413,239,462] "日程状态"
+    Text#conflict_banner_text [267,413,520,462] "暂无时间冲突"
+    Text#seed_conflict_btn [978,415,1210,460] "载入冲突示例" clickable
+  TextArea#input_area [112,546,1168,882] clickable longClickable
+  Text#privacy_tip [112,961,859,1006] "内容将发送到云端模型进行解析"
+  Button#generate_btn [859,917,1168,1050] "生成日程"
+  Text#status_text [56,1141,1224,1190] "已生成 9 条日程"
+  Tabs#main_tabs [0,1190,1280,2832]
+    Swiper [0,1386,1280,2832] scrollable
+      __Common__#result_list [0,1386,1280,2629]
+        Scroll [0,1386,1280,2629] scrollable
+          Column#list_root [0,1386,1280,2629]
+            Text#group_今天 [56,1421,155,1478] "今天"
+            Text [183,1427,254,1472] "3 条"
+            Row#list_item_3 [56,1506,1224,1853]
+              Checkbox#toggle_3 [115,1565,192,1642] "done_3" clickable checkable
+              Text [241,1551,354,1606] "会议"
+              Text [1013,1556,1052,1601] "中"
+              Text#list_title_3 [241,1623,1052,1689] "需求澄清会"
+              Text#list_time_3 [241,1703,1052,1752] "2026-12-17 10:00 – 11:00"
+              Text [241,1759,1052,1808] "地点：5号会议室"
+              Text#delete_3 [1052,1551,1179,1670] "删除" clickable
+            Row#list_item_10 [56,1881,1224,2279]
+              Checkbox#toggle_10 [115,1940,192,2017] "done_10" clickable checkable
+              Text [241,1926,354,1981] "会议"
+              Text [1013,1931,1052,1976] "高"
+              Text#list_title_10 [241,1998,1052,2064] "客户对齐会"
+              Text#list_time_10 [241,2078,1052,2127] "2026-12-17 11:15 – 12:15"
+              Text [241,2134,1052,2183] "地点：线上"
+              Text#list_updated_10 [241,2193,1052,2234] "已调整 · 12-17 09:32"
+              Text#delete_10 [1052,1926,1179,2045] "删除" clickable
+            Row#list_item_1 [56,2307,1224,2629]
+              Checkbox#toggle_1 [115,2366,192,2443] "done_1" clickable checkable
+              Text [241,2352,354,2407] "会议"
+              Text [1013,2357,1052,2402] "中"
+              Text#list_title_1 [241,2424,1052,2490] "项目周会"
+              Text#list_time_1 [241,2504,1052,2553] "2026-12-17 14:00 – 15:30"
+              Text [241,2560,1052,2609] "地点：3号会议室"
+              Text#delete_1 [1052,2352,1179,2471] "删除" clickable
+      Text#seed_btn [514,2643,767,2692] "载入示例数据" clickable
+    Column [0,1190,640,1386] clickable
+      Text#tab_list [0,1225,640,1352] "列表"
+    Column [640,1190,1280,1386] clickable
+      Text#tab_timeline [640,1225,1280,1352] "时间轴"
+devecocli : - Dumping layout…
+所在位置 行:1 字符: 361
++ ... ect -Last 2; Start-Sleep -Seconds 4; devecocli ui layout 2>&1 | Out-F ...
++                                          ~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Dumping layout…:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

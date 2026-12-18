@@ -1,0 +1,35 @@
+﻿[0,0,1280,2832]
+  Column#settings_page [0,137,1280,2734]
+    Text#settings_back [56,185,197,284] "返回" clickable
+    Text#settings_title [197,194,337,276] "设置"
+    Scroll [0,312,1280,2734] scrollable
+      Text#provider_section_title [56,340,1224,406] "模型服务配置"
+      Text [56,420,1224,465] "API Key 仅保存在本机偏好设置中，不会写入源码或日志"
+      Text [56,507,1224,560] "主 Provider（智谱 GLM）"
+      Text [56,588,1224,637] "名称"
+devecocli : - Dumping layout…
+所在位置 行:1 字符: 611
++ ... .jpeg" 2>&1 | Select-Object -Last 1; devecocli ui layout 2>&1 | Out-F ...
++                                          ~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Dumping layout…:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+      TextInput#provider_primary_name [56,651,1224,791] "glm" clickable longClickable scrollable
+      Text [56,826,1224,875] "模型"
+      TextInput#provider_primary_model [56,889,1224,1029] "glm-4.7-flash" clickable longClickable scrollable
+      Text [56,1064,1224,1113] "API Key"
+      TextInput#provider_primary_key [56,1127,1224,1267] clickable longClickable scrollable
+        Stack [1119,1162,1224,1232] clickable
+      Text [56,1302,1224,1351] "Endpoint"
+      TextInput#provider_primary_endpoint [56,1365,1224,1505] clickable longClickable scrollable
+      Text [56,1561,1224,1614] "备用 Provider（通义千问）"
+      Text [56,1642,1224,1691] "名称"
+      TextInput#provider_backup_name [56,1705,1224,1845] clickable longClickable scrollable
+      Text [56,1880,1224,1929] "模型"
+      TextInput#provider_backup_model [56,1943,1224,2083] clickable longClickable scrollable
+      Text [56,2118,1224,2167] "API Key"
+      TextInput#provider_backup_key [56,2181,1224,2321] clickable longClickable scrollable
+        Stack [1119,2216,1224,2286] clickable
+      Text [56,2356,1224,2405] "Endpoint"
+      TextInput#provider_backup_endpoint [56,2419,1224,2559] clickable longClickable scrollable
+      Button#save_settings_btn [915,2594,1224,2734] "保存设置" clickable

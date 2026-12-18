@@ -1,0 +1,92 @@
+> hvigor [32mUP-TO-DATE :entry:default@PreBuild...  [39m
+> hvigor [32mFinished :entry:default@CreateModuleInfo... after 1 ms [39m
+> hvigor [32mFinished :entry:default@CreateBuildProfile... after 13 ms [39m
+> hvigor [32mFinished :entry:default@PreCheckSyscap... after 1 ms [39m
+> hvigor [32mFinished :entry:default@GenerateUnitTestTemplate... after 11 ms [39m
+> hvigor [32mFinished :entry:default@GeneratePkgContextInfo... after 9 ms [39m
+> hvigor [32mFinished :entry:default@MergeProfile... after 10 ms [39m
+> hvigor [32mFinished :entry:default@ProcessRouterMap... after 11 ms [39m
+> hvigor [32mFinished :entry:default@ProcessShareConfig... after 9 ms [39m
+> hvigor [32mFinished :entry:default@ProcessStartupConfig... after 3 ms [39m
+> hvigor [32mFinished :entry:default@ProcessProfile... after 162 ms [39m
+> hvigor [32mFinished :entry:default@GenerateLoaderJson... after 16 ms [39m
+> hvigor [32mFinished :entry:default@UnitTestProcessProfile... after 5 ms [39m
+> hvigor [32mFinished :entry:default@ProcessResource... after 7 ms [39m
+> hvigor [32mFinished :entry:default@CompileResource... after 331 ms [39m
+> hvigor [32mFinished :entry:default@ReplaceUnitTestIndexFile... after 5 ms [39m
+> hvigor [32mFinished :entry:default@BuildUnitTestHook... after 1 ms [39m
+hvigorw.bat : > hvigor [33mWARN: [33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/entryabil
+ity/EntryAbility.ets:10:42
+所在位置 行:1 字符: 216
++ ... tudio\sdk"; & "D:\Huawei\DevEco Studio\tools\hvigor\bin\hvigorw.bat"  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (> hvigor [33mW...ility.ets:10:42:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[39m
+> hvigor [32mFinished :entry:default@UnitTestArkTS... after 3 s 768 ms [39m
+> hvigor [32mWindows_NT[39m
+> hvigor [32mWindows_NT[39m
+> hvigor [32mFinished write html report[39m
+> hvigor [32mFinished :entry:default@GenerateUnitTestResult... after 1 s 355 ms [39m
+> hvigor [32mFinished :entry:test... after 1 ms [39m
+> hvigor [32mBUILD SUCCESSFUL in 8 s 188 ms [39m
+
+20 tasks in total: 19 executed, 1 up-to-date
+
+===== DETAILED TEST RESULT (entry/.test/default/intermediates/test/coverage_data/test_result.txt) =====
+class=ValidatorTest
+test=S1-TC01_valid_meeting_pass
+result=Success
+test=S1-TC02_valid_null_times_pass
+result=Success
+test=S1-TC03_extra_top_key_reject
+result=Success
+test=S1-TC04_version_not_2_reject
+result=Success
+test=S1-TC05_missing_items_reject
+result=Success
+test=S1-TC06_item_missing_field_reject
+result=Success
+test=S1-TC07_item_extra_field_reject
+result=Success
+test=S1-TC08_english_type_reject
+result=Success
+test=S1-TC09_out_of_enum_type_reject
+result=Success
+test=S1-TC10_title_over_20_reject
+result=Success
+test=S1-TC11_empty_title_reject
+result=Success
+test=S1-TC12_bad_startTime_format_reject
+result=Success
+test=S1-TC13_end_before_start_reject
+result=Success
+test=S1-TC14_illegal_priority_reject
+result=Success
+test=S1-TC15_confidence_negative_reject
+result=Success
+test=S1-TC16_confidence_over_1_reject
+result=Success
+test=S1-TC17_confidence_string_reject
+result=Success
+test=S1-TC18_warnings_non_string_item_reject
+result=Success
+test=S1-TC19_warnings_not_array_reject
+result=Success
+test=S1-TC20_top_null_reject
+result=Success
+test=S1-TC21_top_array_reject
+result=Success
+test=S1-TC22_item_not_object_reject
+result=Success
+test=S1-TC23_golden_meeting_fields
+result=Success
+test=S1-TC24_golden_task_priority
+result=Success
+class=localUnitTest
+test=assertContain
+result=Success
+Tests run: 25, Failure: 0, Error: 0, Pass: 25, Ignore: 0

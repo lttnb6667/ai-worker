@@ -1,0 +1,27 @@
+# Stage2 grep 证据 2026-12-17 13:44:41
+
+## 1) 硬编码密钥扫描（sk-/Bearer 明文常量，仅排除请求头拼接）
+结果：以上无输出即为 0 命中
+
+## 2) 日志代码中的 Authorization / apiKey
+结果：以上无输出即为 0 命中（LlmService/HttpNodeClient 无任何日志输出）
+
+## 3) bundleName
+"bundleName": "com.aiworker.agenda",
+
+## 4) 权限
+"name": "ohos.permission.INTERNET"
+
+## 5) 主备 Provider 常量
+LlmService.ets:34: export const DEFAULT_PRIMARY_NAME: string = 'glm';
+LlmService.ets:35: export const DEFAULT_PRIMARY_MODEL: string = 'glm-4.7-flash';
+LlmService.ets:36: export const DEFAULT_PRIMARY_ENDPOINT: string = 'https://open.bigmodel.cn/api/paas/v4/chat/completions';
+LlmService.ets:38: export const DEFAULT_BACKUP_NAME: string = 'qwen';
+LlmService.ets:39: export const DEFAULT_BACKUP_MODEL: string = 'qwen-flash';
+LlmService.ets:40: export const DEFAULT_BACKUP_ENDPOINT: string =
+LlmService.ets:214: return DEFAULT_BACKUP_ENDPOINT;
+LlmService.ets:217: return DEFAULT_PRIMARY_ENDPOINT;
+LlmService.ets:225: return DEFAULT_PRIMARY_ENDPOINT;
+LlmService.ets:237: return DEFAULT_BACKUP_MODEL;
+LlmService.ets:240: return DEFAULT_PRIMARY_MODEL;
+LlmService.ets:242: return DEFAULT_PRIMARY_MODEL;

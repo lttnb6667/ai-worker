@@ -1,0 +1,30 @@
+﻿# Stage 1 环境与工具链证据（stage1_env.txt）
+生成时间: 2026-12-17 12:28:24
+
+## devecocli --version
+1.3.4
+
+## node -v
+v22.23.4
+
+## hvigorw 检查
+Get-Command hvigorw => NOT FOUND (未在 PATH)
+工程根 hvigorw / hvigorw.bat 存在性:
+  hvigorw: False
+  hvigorw.bat: False
+DevEco 内置 hvigorw.bat: True (D:\Huawei\DevEco Studio\tools\hvigor\bin\hvigorw.bat)
+DevEco 内置 node.exe: True
+
+## devecocli 子命令（确认无 test 子命令）
+Commands: build, run, update, device, emulator, auth, skills, log, create, init, serve, docs, ui, check, signature
+=> 无 test 子命令，本地单测走 DevEco 内置 hvigorw.bat。
+
+## 环境变量
+DEVECO_SDK_HOME 未预置；需指向 D:\Huawei\DevEco Studio\sdk 才能构建/测试。
+
+## 测试命令与结果
+命令: hvigorw test --mode module -p module=entry@default -p product=default -p buildMode=debug
+hvigorw 不在 PATH；首次直接调用 DevEco hvigorw.bat 因 DEVECO_SDK_HOME 缺失失败（Error 00303217）。
+fallback（有效）: 设置 $env:DEVECO_SDK_HOME='D:\Huawei\DevEco Studio\sdk' 后调用 D:\Huawei\DevEco Studio\tools\hvigor\bin\hvigorw.bat test ...
+结果: BUILD SUCCESSFUL；Tests run: 25, Failure: 0, Error: 0, Pass: 25, Ignore: 0
+原始输出: artifacts/stage1_test_output.txt

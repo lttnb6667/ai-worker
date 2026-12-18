@@ -1,0 +1,415 @@
+﻿[
+  {
+    "bounds": [
+      0,
+      0,
+      1280,
+      2832
+    ],
+    "children": [
+      {
+        "id": "settings_page",
+        "type": "Column",
+        "bounds": [
+          0,
+          137,
+          1280,
+          2734
+        ],
+        "children": [
+          {
+            "id": "settings_back",
+            "type": "Text",
+            "text": "返回",
+            "bounds": [
+              56,
+              185,
+              197,
+              284
+            ],
+            "clickable": true,
+            "children": []
+          },
+          {
+            "id": "settings_title",
+            "type": "Text",
+            "text": "设置",
+            "bounds": [
+              197,
+              194,
+              337,
+              276
+            ],
+            "children": []
+          },
+          {
+            "type": "Scroll",
+            "bounds": [
+              0,
+              312,
+              1280,
+              2734
+            ],
+            "scrollable": true,
+            "children": [
+              {
+                "id": "provider_section_title",
+                "type": "Text",
+                "text": "模型服务配置",
+                "bounds": [
+                  56,
+                  340,
+                  1224,
+                  406
+                ],
+                "children": []
+              },
+              {
+                "type": "Text",
+                "text": "API Key 仅保存在本机偏好设置中，不会写入源码或日志",
+                "bounds": [
+                  56,
+                  420,
+                  1224,
+                  465
+                ],
+                "children": []
+              },
+              {
+                "type": "Text",
+                "text": "主 Provider（自定义）",
+                "bounds": [
+                  56,
+                  507,
+                  1224,
+                  560
+                ],
+                "children": []
+              },
+              {
+                "id": "provider_primary_kind_glm",
+                "type": "Button",
+                "text": "智谱 GLM",
+                "bounds": [
+                  56,
+                  588,
+                  332,
+                  693
+                ],
+                "clickable": true,
+                "children": []
+              },
+              {
+                "id": "provider_primary_kind_qwen",
+                "type": "Button",
+                "text": "通义千问",
+                "bounds": [
+                  353,
+                  588,
+                  630,
+                  693
+                ],
+                "clickable": true,
+                "children": []
+              },
+              {
+                "id": "provider_primary_kind_deepseek",
+                "type": "Button",
+                "text": "DeepSeek",
+                "bounds": [
+                  651,
+                  588,
+                  927,
+                  693
+                ],
+                "clickable": true,
+                "children": []
+              },
+              {
+                "id": "provider_primary_kind_custom",
+                "type": "Button",
+                "text": "自定义",
+                "bounds": [
+                  948,
+                  588,
+                  1224,
+                  693
+                ],
+                "clickable": true,
+                "children": []
+              },
+              {
+                "type": "Text",
+                "text": "名称",
+                "bounds": [
+                  56,
+                  721,
+                  1224,
+                  770
+                ],
+                "children": []
+              },
+              {
+                "id": "provider_primary_name",
+                "type": "TextInput",
+                "text": "custom",
+                "bounds": [
+                  56,
+                  784,
+                  1224,
+                  924
+                ],
+                "clickable": true,
+                "longClickable": true,
+                "scrollable": true,
+                "children": []
+              },
+              {
+                "type": "Text",
+                "text": "模型（预置下拉，可手填自定义）",
+                "bounds": [
+                  56,
+                  959,
+                  1224,
+                  1008
+                ],
+                "children": []
+              },
+              {
+                "id": "provider_primary_model_select",
+                "type": "Select",
+                "text": "my-openai-model",
+                "bounds": [
+                  56,
+                  1022,
+                  1224,
+                  1162
+                ],
+                "clickable": true,
+                "children": []
+              },
+              {
+                "type": "Text",
+                "text": "模型名（自定义…时手填）",
+                "bounds": [
+                  56,
+                  1197,
+                  1224,
+                  1246
+                ],
+                "children": []
+              },
+              {
+                "id": "provider_primary_model",
+                "type": "TextInput",
+                "text": "my-openai-model",
+                "bounds": [
+                  56,
+                  1260,
+                  1224,
+                  1400
+                ],
+                "clickable": true,
+                "longClickable": true,
+                "scrollable": true,
+                "children": []
+              },
+              {
+                "type": "Text",
+                "text": "API Key",
+                "bounds": [
+                  56,
+                  1435,
+                  1224,
+                  1484
+                ],
+                "children": []
+              },
+              {
+                "id": "provider_primary_key",
+                "type": "TextInput",
+                "bounds": [
+                  56,
+                  1498,
+                  1224,
+                  1638
+                ],
+                "clickable": true,
+                "longClickable": true,
+                "scrollable": true,
+                "children": [
+                  {
+                    "type": "Stack",
+                    "bounds": [
+                      1119,
+                      1533,
+                      1224,
+                      1603
+                    ],
+                    "clickable": true,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "type": "Text",
+                "text": "Endpoint",
+                "bounds": [
+                  56,
+                  1673,
+                  1224,
+                  1722
+                ],
+                "children": []
+              },
+              {
+                "id": "provider_primary_endpoint",
+                "type": "TextInput",
+                "text": "https://my.host/v1/chat/completions",
+                "bounds": [
+                  56,
+                  1736,
+                  1224,
+                  1876
+                ],
+                "clickable": true,
+                "longClickable": true,
+                "scrollable": true,
+                "children": []
+              },
+              {
+                "id": "provider_primary_hint",
+                "type": "Text",
+                "text": "自定义：任意 OpenAI 兼容端点；模型名按服务商文档填写。",
+                "bounds": [
+                  56,
+                  1911,
+                  1224,
+                  1952
+                ],
+                "children": []
+              },
+              {
+                "type": "Text",
+                "text": "启用备用 Provider",
+                "bounds": [
+                  56,
+                  2008,
+                  1086,
+                  2061
+                ],
+                "children": []
+              },
+              {
+                "type": "Text",
+                "text": "默认开启；关闭后主 Provider 失败不再切备用",
+                "bounds": [
+                  56,
+                  2068,
+                  1086,
+                  2109
+                ],
+                "children": []
+              },
+              {
+                "id": "backup_enabled_toggle",
+                "type": "Toggle",
+                "bounds": [
+                  1092,
+                  2024,
+                  1218,
+                  2094
+                ],
+                "clickable": true,
+                "checkable": true,
+                "children": []
+              },
+              {
+                "id": "save_settings_btn",
+                "type": "Button",
+                "text": "保存设置",
+                "bounds": [
+                  915,
+                  2137,
+                  1224,
+                  2277
+                ],
+                "clickable": true,
+                "children": []
+              },
+              {
+                "id": "json_section_title",
+                "type": "Text",
+                "text": "导出 / 导入数据（JSON）",
+                "bounds": [
+                  56,
+                  2418,
+                  1224,
+                  2484
+                ],
+                "children": []
+              },
+              {
+                "type": "Text",
+                "text": "可读可编辑，适合人手动搬运、跨设备/跨机器；导入按 Schema 校验，可合并或覆盖",
+                "bounds": [
+                  56,
+                  2498,
+                  1224,
+                  2588
+                ],
+                "children": []
+              },
+              {
+                "id": "json_export_btn",
+                "type": "Button",
+                "text": "导出 JSON",
+                "bounds": [
+                  56,
+                  2630,
+                  389,
+                  2734
+                ],
+                "clickable": true,
+                "children": []
+              },
+              {
+                "id": "json_import_merge_btn",
+                "type": "Button",
+                "text": "导入（合并）",
+                "bounds": [
+                  417,
+                  2630,
+                  803,
+                  2734
+                ],
+devecocli : - Dumping layout…
+所在位置 行:1 字符: 228
++ ... tart-Sleep -Seconds 2; devecocli ui layout --format json 2>&1 | Out-F ...
++                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Dumping layout…:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+                "clickable": true,
+                "children": []
+              },
+              {
+                "id": "json_import_replace_btn",
+                "type": "Button",
+                "text": "导入（覆盖）",
+                "bounds": [
+                  831,
+                  2630,
+                  1217,
+                  2734
+                ],
+                "clickable": true,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

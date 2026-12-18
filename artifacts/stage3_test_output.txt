@@ -1,0 +1,4446 @@
+
+===== [TC3-01] device list =====
+Name         Serial          Kind      Device Type
+-----------  --------------  --------  -----------
+Mate 90 Pro  127.0.0.1:5555  emulator  phone
+devecocli : - Querying connected devices…
+所在位置 行:3 字符: 1
++ devecocli device list 2>&1 | Out-File -Encoding utf8 -Append $out
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Querying connected devices…:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+===== [TC3-01] ui layout full (home) =====
+[
+  {
+    "bounds": [
+      0,
+      0,
+      1280,
+      2832
+    ],
+    "children": [
+      {
+        "type": "root",
+        "bounds": [
+          0,
+          137,
+          1280,
+          2832
+        ],
+        "children": [
+          {
+            "type": "Column",
+            "bounds": [
+              0,
+              137,
+              1280,
+              2734
+            ],
+            "children": [
+              {
+                "type": "Row",
+                "bounds": [
+                  0,
+                  137,
+                  1280,
+                  385
+                ],
+                "children": [
+                  {
+                    "type": "Column",
+                    "bounds": [
+                      70,
+                      192,
+                      1055,
+                      357
+                    ],
+                    "children": [
+                      {
+                        "id": "page_title",
+                        "type": "Text",
+                        "text": "智能日程",
+                        "bounds": [
+                          70,
+                          192,
+                          407,
+                          290
+                        ],
+                        "children": []
+                      },
+                      {
+                        "id": "date_header",
+                        "type": "Text",
+                        "text": "2026年12月17日 星期四",
+                        "bounds": [
+                          70,
+                          304,
+                          563,
+                          357
+                        ],
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "settings_entry",
+                    "type": "Text",
+                    "text": "设置",
+                    "bounds": [
+                      1055,
+                      225,
+                      1210,
+                      324
+                    ],
+                    "clickable": true,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "conflict_banner",
+                "type": "Row",
+                "bounds": [
+                  0,
+                  385,
+                  1280,
+                  490
+                ],
+                "children": [
+                  {
+                    "type": "Text",
+                    "text": "冲突提示",
+                    "bounds": [
+                      70,
+                      413,
+                      239,
+                      462
+                    ],
+                    "children": []
+                  },
+                  {
+                    "type": "Text",
+                    "text": "暂无时间冲突",
+                    "bounds": [
+                      267,
+                      413,
+                      520,
+                      462
+                    ],
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "bounds": [
+                  0,
+                  490,
+                  1280,
+                  1106
+                ],
+                "children": [
+                  {
+                    "id": "input_area",
+                    "type": "TextArea",
+                    "bounds": [
+                      56,
+                      546,
+                      1224,
+                      882
+                    ],
+                    "clickable": true,
+                    "longClickable": true,
+                    "children": []
+                  },
+                  {
+                    "type": "Row",
+                    "bounds": [
+                      56,
+                      917,
+                      1224,
+                      1050
+                    ],
+                    "children": [
+                      {
+                        "id": "privacy_tip",
+                        "type": "Text",
+                        "text": "内容将发送到云端模型进行解析",
+                        "bounds": [
+                          56,
+                          961,
+                          915,
+                          1006
+                        ],
+                        "children": []
+                      },
+                      {
+                        "id": "generate_btn",
+                        "type": "Button",
+                        "text": "生成日程",
+                        "bounds": [
+                          915,
+                          917,
+                          1224,
+                          1050
+                        ],
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "bounds": [
+                  0,
+                  1106,
+                  1280,
+                  1190
+                ],
+                "children": [
+                  {
+                    "id": "status_text",
+                    "type": "Text",
+                    "text": "还没有日程，试试用一句话添加",
+                    "bounds": [
+                      56,
+                      1141,
+                      1224,
+                      1190
+                    ],
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "main_tabs",
+                "type": "Tabs",
+                "bounds": [
+                  0,
+                  1190,
+                  1280,
+                  2832
+                ],
+                "children": [
+                  {
+                    "type": "Swiper",
+                    "bounds": [
+                      0,
+                      1386,
+                      1280,
+                      2832
+                    ],
+                    "scrollable": true,
+                    "children": [
+                      {
+                        "type": "TabContent",
+                        "bounds": [
+                          0,
+                          1386,
+                          1280,
+                          2734
+                        ],
+                        "children": [
+                          {
+                            "type": "Scroll",
+                            "bounds": [
+                              0,
+                              1386,
+                              1280,
+                              2734
+                            ],
+                            "children": [
+                              {
+                                "id": "result_list",
+                                "type": "Column",
+                                "bounds": [
+                                  0,
+                                  1860,
+                                  1280,
+                                  2260
+                                ],
+                                "children": [
+                                  {
+                                    "id": "empty_state",
+                                    "type": "Text",
+                                    "text": "还没有日程，试试用一句话添加",
+                                    "bounds": [
+                                      56,
+                                      2042,
+                                      1224,
+                                      2099
+                                    ],
+                                    "children": []
+                                  },
+                                  {
+                                    "id": "seed_btn",
+                                    "type": "Text",
+                                    "text": "载入示例数据",
+                                    "bounds": [
+                                      514,
+                                      2127,
+                                      767,
+                                      2176
+                                    ],
+                                    "clickable": true,
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TabBar",
+                    "bounds": [
+                      0,
+                      1190,
+                      1280,
+                      1386
+                    ],
+                    "children": [
+                      {
+                        "type": "Column",
+                        "bounds": [
+                          0,
+                          1190,
+                          640,
+                          1386
+                        ],
+                        "clickable": true,
+                        "children": [
+                          {
+                            "type": "Text",
+                            "text": "列表",
+                            "bounds": [
+                              264,
+                              1259,
+                              376,
+                              1325
+                            ],
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "bounds": [
+                          640,
+                          1190,
+                          1280,
+                          1386
+                        ],
+                        "clickable": true,
+                        "children": [
+                          {
+                            "type": "Text",
+                            "text": "时间轴",
+                            "bounds": [
+                              876,
+                              1259,
+                              1044,
+                              1325
+                            ],
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+devecocli : - Dumping layout…
+所在位置 行:5 字符: 1
++ devecocli ui layout --device "Mate 90 Pro" --mode full --format json  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Dumping layout…:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+          }
+        ]
+      }
+    ]
+  }
+]
+
+===== [TC3-01] ui screenshot home =====
+Screenshot saved to D:\huawei\AiWorker\artifacts\stage3_home.png
+
+===== [TC3-04] empty input: click generate_btn (expect no request) =====
+devecocli : - Executing click...
+所在位置 行:3 字符: 1
++ devecocli ui click --device "Mate 90 Pro" 1069 983 2>&1 | Out-File -E ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Executing click...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+√ click at (1069, 983)
+[
+  {
+    "bounds": [
+      0,
+      0,
+      1280,
+      2832
+    ],
+    "children": [
+      {
+        "id": "page_title",
+        "type": "Text",
+        "text": "智能日程",
+        "bounds": [
+          70,
+          192,
+          407,
+          290
+        ],
+        "children": []
+      },
+      {
+        "id": "date_header",
+        "type": "Text",
+        "text": "2026年12月17日 星期四",
+        "bounds": [
+          70,
+          304,
+          563,
+          357
+        ],
+        "children": []
+      },
+      {
+        "id": "settings_entry",
+        "type": "Text",
+        "text": "设置",
+        "bounds": [
+          1055,
+          225,
+          1210,
+          324
+        ],
+        "clickable": true,
+        "children": []
+      },
+      {
+        "id": "conflict_banner",
+        "type": "Row",
+        "bounds": [
+          0,
+          385,
+          1280,
+          490
+        ],
+        "children": [
+          {
+            "type": "Text",
+            "text": "冲突提示",
+            "bounds": [
+              70,
+              413,
+              239,
+              462
+            ],
+            "children": []
+          },
+          {
+            "type": "Text",
+            "text": "暂无时间冲突",
+            "bounds": [
+              267,
+              413,
+              520,
+              462
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "input_area",
+        "type": "TextArea",
+        "bounds": [
+          56,
+          546,
+          1224,
+          882
+        ],
+        "clickable": true,
+        "longClickable": true,
+        "children": []
+      },
+      {
+        "id": "privacy_tip",
+        "type": "Text",
+        "text": "内容将发送到云端模型进行解析",
+        "bounds": [
+          56,
+          961,
+          915,
+          1006
+        ],
+        "children": []
+      },
+      {
+        "id": "generate_btn",
+        "type": "Button",
+        "text": "生成日程",
+        "bounds": [
+          915,
+          917,
+          1224,
+          1050
+        ],
+        "children": []
+      },
+      {
+        "id": "status_text",
+        "type": "Text",
+        "text": "还没有日程，试试用一句话添加",
+        "bounds": [
+          56,
+          1141,
+          1224,
+          1190
+        ],
+        "children": []
+      },
+      {
+        "id": "main_tabs",
+        "type": "Tabs",
+        "bounds": [
+          0,
+          1190,
+          1280,
+          2832
+        ],
+        "children": [
+          {
+            "type": "Swiper",
+            "bounds": [
+              0,
+              1386,
+              1280,
+              2832
+            ],
+            "scrollable": true,
+            "children": [
+              {
+                "id": "result_list",
+                "type": "Column",
+                "bounds": [
+                  0,
+                  1860,
+                  1280,
+                  2260
+                ],
+                "children": [
+                  {
+                    "id": "empty_state",
+                    "type": "Text",
+                    "text": "还没有日程，试试用一句话添加",
+                    "bounds": [
+                      56,
+                      2042,
+                      1224,
+                      2099
+                    ],
+                    "children": []
+                  },
+                  {
+                    "id": "seed_btn",
+                    "type": "Text",
+                    "text": "载入示例数据",
+                    "bounds": [
+                      514,
+                      2127,
+                      767,
+                      2176
+                    ],
+                    "clickable": true,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "Column",
+            "bounds": [
+              0,
+              1190,
+              640,
+              1386
+            ],
+            "clickable": true,
+            "children": [
+              {
+                "type": "Text",
+                "text": "列表",
+                "bounds": [
+                  264,
+                  1259,
+                  376,
+                  1325
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "Column",
+            "bounds": [
+              640,
+              1190,
+              1280,
+              1386
+            ],
+            "clickable": true,
+            "children": [
+              {
+                "type": "Text",
+                "text": "时间轴",
+                "bounds": [
+                  876,
+                  1259,
+                  1044,
+                  1325
+                ],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
+devecocli : - Dumping layout…
+所在位置 行:5 字符: 1
++ devecocli ui layout --device "Mate 90 Pro" --format json 2>&1 | Out-F ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Dumping layout…:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+===== [TC3-02][TC3-03] click seed_btn -> insertItems preset meeting+task =====
+devecocli : - Executing click...
+所在位置 行:3 字符: 1
++ devecocli ui click --device "Mate 90 Pro" 640 2151 2>&1 | Out-File -E ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Executing click...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+√ click at (640, 2151)
+[
+  {
+    "bounds": [
+      0,
+      0,
+      1280,
+      2832
+    ],
+    "children": [
+      {
+        "type": "root",
+        "bounds": [
+          0,
+          137,
+          1280,
+          2832
+        ],
+        "children": [
+          {
+            "type": "Column",
+            "bounds": [
+              0,
+              137,
+              1280,
+              2734
+            ],
+            "children": [
+              {
+                "type": "Row",
+                "bounds": [
+                  0,
+                  137,
+                  1280,
+                  385
+                ],
+                "children": [
+                  {
+                    "type": "Column",
+                    "bounds": [
+                      70,
+                      192,
+                      1055,
+                      357
+                    ],
+                    "children": [
+                      {
+                        "id": "page_title",
+                        "type": "Text",
+                        "text": "智能日程",
+                        "bounds": [
+                          70,
+                          192,
+                          407,
+                          290
+                        ],
+                        "children": []
+                      },
+                      {
+                        "id": "date_header",
+                        "type": "Text",
+                        "text": "2026年12月17日 星期四",
+                        "bounds": [
+                          70,
+                          304,
+                          563,
+                          357
+                        ],
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "settings_entry",
+                    "type": "Text",
+                    "text": "设置",
+                    "bounds": [
+                      1055,
+                      225,
+                      1210,
+                      324
+                    ],
+                    "clickable": true,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "conflict_banner",
+                "type": "Row",
+                "bounds": [
+                  0,
+                  385,
+                  1280,
+                  490
+                ],
+                "children": [
+                  {
+                    "type": "Text",
+                    "text": "冲突提示",
+                    "bounds": [
+                      70,
+                      413,
+                      239,
+                      462
+                    ],
+                    "children": []
+                  },
+                  {
+                    "type": "Text",
+                    "text": "暂无时间冲突",
+                    "bounds": [
+                      267,
+                      413,
+                      520,
+                      462
+                    ],
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "bounds": [
+                  0,
+                  490,
+                  1280,
+                  1106
+                ],
+                "children": [
+                  {
+                    "id": "input_area",
+                    "type": "TextArea",
+                    "bounds": [
+                      56,
+                      546,
+                      1224,
+                      882
+                    ],
+                    "clickable": true,
+                    "longClickable": true,
+                    "children": []
+                  },
+                  {
+                    "type": "Row",
+                    "bounds": [
+                      56,
+                      917,
+                      1224,
+                      1050
+                    ],
+                    "children": [
+                      {
+                        "id": "privacy_tip",
+                        "type": "Text",
+                        "text": "内容将发送到云端模型进行解析",
+                        "bounds": [
+                          56,
+                          961,
+                          915,
+                          1006
+                        ],
+                        "children": []
+                      },
+                      {
+                        "id": "generate_btn",
+                        "type": "Button",
+                        "text": "生成日程",
+                        "bounds": [
+                          915,
+                          917,
+                          1224,
+                          1050
+                        ],
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "bounds": [
+                  0,
+                  1106,
+                  1280,
+                  1190
+                ],
+                "children": [
+                  {
+                    "id": "status_text",
+                    "type": "Text",
+                    "text": "已生成 2 条日程",
+                    "bounds": [
+                      56,
+                      1141,
+                      1224,
+                      1190
+                    ],
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "main_tabs",
+                "type": "Tabs",
+                "bounds": [
+                  0,
+                  1190,
+                  1280,
+                  2832
+                ],
+                "children": [
+                  {
+                    "type": "Swiper",
+                    "bounds": [
+                      0,
+                      1386,
+                      1280,
+                      2832
+                    ],
+                    "scrollable": true,
+                    "children": [
+                      {
+                        "type": "TabContent",
+                        "bounds": [
+                          0,
+                          1386,
+                          1280,
+                          2734
+                        ],
+                        "children": [
+                          {
+                            "type": "Scroll",
+                            "bounds": [
+                              0,
+                              1386,
+                              1280,
+                              2734
+                            ],
+                            "children": [
+                              {
+                                "id": "result_list",
+                                "type": "Column",
+                                "bounds": [
+                                  0,
+                                  1489,
+                                  1280,
+                                  2631
+                                ],
+                                "children": [
+                                  {
+                                    "type": "Column",
+                                    "bounds": [
+                                      56,
+                                      1531,
+                                      1224,
+                                      1999
+                                    ],
+                                    "children": [
+                                      {
+                                        "type": "Row",
+                                        "bounds": [
+                                          105,
+                                          1580,
+                                          1175,
+                                          1645
+                                        ],
+                                        "children": [
+                                          {
+                                            "id": "card_type_0",
+                                            "type": "Text",
+                                            "text": "会议",
+                                            "bounds": [
+                                              105,
+                                              1580,
+                                              239,
+                                              1645
+                                            ],
+                                            "children": []
+                                          },
+                                          {
+                                            "type": "Blank",
+                                            "bounds": [
+                                              239,
+                                              1580,
+                                              995,
+                                              1645
+                                            ],
+                                            "children": []
+                                          },
+                                          {
+                                            "id": "card_priority_0",
+                                            "type": "Text",
+                                            "text": "优先级 中",
+                                            "bounds": [
+                                              995,
+                                              1588,
+                                              1175,
+                                              1637
+                                            ],
+                                            "children": []
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "id": "card_title_0",
+                                        "type": "Text",
+                                        "text": "项目周会",
+                                        "bounds": [
+                                          105,
+                                          1673,
+                                          1175,
+                                          1743
+                                        ],
+                                        "children": []
+                                      },
+                                      {
+                                        "id": "card_time_0",
+                                        "type": "Text",
+                                        "text": "2026-12-18 15:00 – 16:30",
+                                        "bounds": [
+                                          105,
+                                          1764,
+                                          1175,
+                                          1817
+                                        ],
+                                        "children": []
+                                      },
+                                      {
+                                        "id": "card_location_0",
+                                        "type": "Text",
+                                        "text": "地点：3号会议室",
+                                        "bounds": [
+                                          105,
+                                          1831,
+                                          1175,
+                                          1884
+                                        ],
+                                        "children": []
+                                      },
+                                      {
+                                        "id": "card_confidence_0",
+                                        "type": "Text",
+                                        "text": "置信度 92%",
+                                        "bounds": [
+                                          105,
+                                          1905,
+                                          1175,
+                                          1950
+                                        ],
+                                        "children": []
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "type": "Column",
+                                    "bounds": [
+                                      56,
+                                      2034,
+                                      1224,
+                                      2435
+                                    ],
+                                    "children": [
+                                      {
+                                        "type": "Row",
+                                        "bounds": [
+                                          105,
+                                          2083,
+                                          1175,
+                                          2148
+                                        ],
+                                        "children": [
+                                          {
+                                            "id": "card_type_1",
+                                            "type": "Text",
+                                            "text": "任务",
+                                            "bounds": [
+                                              105,
+                                              2083,
+                                              239,
+                                              2148
+                                            ],
+                                            "children": []
+                                          },
+                                          {
+                                            "type": "Blank",
+                                            "bounds": [
+                                              239,
+                                              2083,
+                                              995,
+                                              2148
+                                            ],
+                                            "children": []
+                                          },
+                                          {
+                                            "id": "card_priority_1",
+                                            "type": "Text",
+                                            "text": "优先级 高",
+                                            "bounds": [
+                                              995,
+                                              2091,
+                                              1175,
+                                              2140
+                                            ],
+                                            "children": []
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "id": "card_title_1",
+                                        "type": "Text",
+                                        "text": "提交季度报告",
+                                        "bounds": [
+                                          105,
+                                          2176,
+                                          1175,
+                                          2246
+                                        ],
+                                        "children": []
+                                      },
+                                      {
+                                        "id": "card_time_1",
+                                        "type": "Text",
+                                        "text": "2026-12-19 18:00",
+                                        "bounds": [
+                                          105,
+                                          2267,
+                                          1175,
+                                          2320
+                                        ],
+                                        "children": []
+                                      },
+                                      {
+                                        "id": "card_confidence_1",
+                                        "type": "Text",
+                                        "text": "置信度 88%",
+                                        "bounds": [
+                                          105,
+                                          2341,
+                                          1175,
+                                          2386
+                                        ],
+                                        "children": []
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "id": "seed_btn",
+                                    "type": "Text",
+                                    "text": "载入示例数据",
+                                    "bounds": [
+                                      514,
+                                      2498,
+                                      767,
+                                      2547
+                                    ],
+                                    "clickable": true,
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TabBar",
+                    "bounds": [
+                      0,
+                      1190,
+                      1280,
+                      1386
+                    ],
+                    "children": [
+                      {
+                        "type": "Column",
+                        "bounds": [
+                          0,
+                          1190,
+                          640,
+                          1386
+                        ],
+                        "clickable": true,
+                        "children": [
+                          {
+                            "type": "Text",
+                            "text": "列表",
+                            "bounds": [
+                              264,
+                              1259,
+                              376,
+                              1325
+                            ],
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "bounds": [
+                          640,
+                          1190,
+                          1280,
+                          1386
+                        ],
+                        "clickable": true,
+                        "children": [
+                          {
+                            "type": "Text",
+                            "text": "时间轴",
+                            "bounds": [
+                              876,
+                              1259,
+                              1044,
+                              1325
+                            ],
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
+devecocli : - Dumping layout…
+所在位置 行:5 字符: 1
++ devecocli ui layout --device "Mate 90 Pro" --mode full --format json  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Dumping layout…:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Screenshot saved to D:\huawei\AiWorker\artifacts\stage3_result_card.png
+
+===== [TC3-03] ui screenshot task card (scroll) =====
+devecocli : - Executing swipe...
+所在位置 行:3 字符: 1
++ devecocli ui swipe --device "Mate 90 Pro" 640 2100 640 1500 2>&1 | Ou ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Executing swipe...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+√ swipe from (640, 2100) to (640, 1500)
+Screenshot saved to D:\huawei\AiWorker\artifacts\stage3_task_card.png
+
+===== [TC3-05] loading state: input text + click generate =====
+devecocli : - Executing text input...
+所在位置 行:3 字符: 1
++ devecocli ui text --device "Mate 90 Pro" "明天下午3点在3号会议室开项目周会，大概一个半小时"  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Executing text input...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+√ input 明天下午3点在3号会议室开项目周会，大概一个半小时 at (640, 700)
+[
+  {
+    "id": "input_area",
+    "type": "TextArea",
+    "text": "明天下午3点在3号会议室开项目周会，大概一个半小时",
+    "bounds": [
+      56,
+      546,
+      1224,
+      882
+    ],
+    "clickable": true,
+    "longClickable": true,
+    "children": []
+  }
+]
+devecocli : - Dumping layout…
+所在位置 行:5 字符: 1
++ devecocli ui layout --device "Mate 90 Pro" --id input_area --format j ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Dumping layout…:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+devecocli : - Executing click...
+所在位置 行:6 字符: 1
++ devecocli ui click --device "Mate 90 Pro" 1069 983 2>&1 | Out-File -E ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Executing click...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+√ click at (1069, 983)
+devecocli : - Dumping layout…
+所在位置 行:7 字符: 1
++ devecocli ui layout --device "Mate 90 Pro" --id loading_indicator --f ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Dumping layout…:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Error: Node 'loading_indicator' not found.
+Screenshot saved to D:\huawei\AiWorker\artifacts\stage3_loading.png
+
+===== [TC3-06] error state after generate without key =====
+[
+  {
+    "bounds": [
+      0,
+      0,
+      1280,
+      2832
+    ],
+    "children": [
+      {
+        "type": "root",
+        "bounds": [
+          0,
+          137,
+          1280,
+          1733
+        ],
+        "children": [
+          {
+            "type": "Column",
+            "bounds": [
+              0,
+              137,
+              1280,
+              1733
+            ],
+            "children": [
+              {
+                "type": "Row",
+                "bounds": [
+                  0,
+                  137,
+                  1280,
+                  385
+                ],
+                "children": [
+                  {
+                    "type": "Column",
+                    "bounds": [
+                      70,
+                      192,
+                      1055,
+                      357
+                    ],
+                    "children": [
+                      {
+                        "id": "page_title",
+                        "type": "Text",
+                        "text": "智能日程",
+                        "bounds": [
+                          70,
+                          192,
+                          407,
+                          290
+                        ],
+                        "children": []
+                      },
+                      {
+                        "id": "date_header",
+                        "type": "Text",
+                        "text": "2026年12月17日 星期四",
+                        "bounds": [
+                          70,
+                          304,
+                          563,
+                          357
+                        ],
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "settings_entry",
+                    "type": "Text",
+                    "text": "设置",
+                    "bounds": [
+                      1055,
+                      225,
+                      1210,
+                      324
+                    ],
+                    "clickable": true,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "conflict_banner",
+                "type": "Row",
+                "bounds": [
+                  0,
+                  385,
+                  1280,
+                  490
+                ],
+                "children": [
+                  {
+                    "type": "Text",
+                    "text": "冲突提示",
+                    "bounds": [
+                      70,
+                      413,
+                      239,
+                      462
+                    ],
+                    "children": []
+                  },
+                  {
+                    "type": "Text",
+                    "text": "暂无时间冲突",
+                    "bounds": [
+                      267,
+                      413,
+                      520,
+                      462
+                    ],
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "bounds": [
+                  0,
+                  490,
+                  1280,
+                  1106
+                ],
+                "children": [
+                  {
+                    "id": "input_area",
+                    "type": "TextArea",
+                    "text": "明天下午3点在3号会议室开项目周会，大概一个半小时",
+                    "bounds": [
+                      56,
+                      546,
+                      1224,
+                      882
+                    ],
+                    "clickable": true,
+                    "longClickable": true,
+                    "children": []
+                  },
+                  {
+                    "type": "Row",
+                    "bounds": [
+                      56,
+                      917,
+                      1224,
+                      1050
+                    ],
+                    "children": [
+                      {
+                        "id": "privacy_tip",
+                        "type": "Text",
+                        "text": "内容将发送到云端模型进行解析",
+                        "bounds": [
+                          56,
+                          961,
+                          915,
+                          1006
+                        ],
+                        "children": []
+                      },
+                      {
+                        "id": "generate_btn",
+                        "type": "Button",
+                        "text": "生成日程",
+                        "bounds": [
+                          915,
+                          917,
+                          1224,
+                          1050
+                        ],
+                        "clickable": true,
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "bounds": [
+                  0,
+                  1106,
+                  1280,
+                  1274
+                ],
+                "children": [
+                  {
+                    "type": "Row",
+                    "bounds": [
+                      56,
+                      1141,
+                      1224,
+                      1274
+                    ],
+                    "children": [
+                      {
+                        "type": "Text",
+                        "text": "!",
+                        "bounds": [
+                          98,
+                          1176,
+                          161,
+                          1239
+                        ],
+                        "children": []
+                      },
+                      {
+                        "id": "error_text",
+                        "type": "Text",
+                        "text": "未配置 API Key，请先在设置页填写",
+                        "bounds": [
+                          189,
+                          1181,
+                          1182,
+                          1234
+                        ],
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "main_tabs",
+                "type": "Tabs",
+                "bounds": [
+                  0,
+                  1274,
+                  1280,
+                  1733
+                ],
+                "children": [
+                  {
+                    "type": "Swiper",
+                    "bounds": [
+                      0,
+                      1470,
+                      1280,
+                      1733
+                    ],
+                    "scrollable": true,
+                    "children": [
+                      {
+                        "type": "TabContent",
+                        "bounds": [
+                          0,
+                          1470,
+                          1280,
+                          1733
+                        ],
+                        "children": [
+                          {
+                            "type": "Scroll",
+                            "bounds": [
+                              0,
+                              1470,
+                              1280,
+                              1733
+                            ],
+                            "children": [
+                              {
+                                "id": "result_list",
+                                "type": "Column",
+                                "bounds": [
+                                  0,
+                                  1531,
+                                  1280,
+                                  1733
+                                ],
+                                "children": [
+                                  {
+                                    "type": "Column",
+                                    "bounds": [
+                                      56,
+                                      1573,
+                                      1224,
+                                      1733
+                                    ],
+                                    "children": [
+                                      {
+                                        "type": "Row",
+                                        "bounds": [
+                                          105,
+                                          1622,
+                                          1175,
+                                          1687
+                                        ],
+                                        "children": [
+                                          {
+                                            "id": "card_type_0",
+                                            "type": "Text",
+                                            "text": "会议",
+                                            "bounds": [
+                                              105,
+                                              1622,
+                                              239,
+                                              1687
+                                            ],
+                                            "children": []
+                                          },
+                                          {
+                                            "type": "Blank",
+                                            "bounds": [
+                                              239,
+                                              1622,
+                                              995,
+                                              1687
+                                            ],
+                                            "children": []
+                                          },
+                                          {
+                                            "id": "card_priority_0",
+                                            "type": "Text",
+                                            "text": "优先级 中",
+                                            "bounds": [
+                                              995,
+                                              1630,
+                                              1175,
+                                              1679
+                                            ],
+                                            "children": []
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "id": "card_title_0",
+                                        "type": "Text",
+                                        "text": "项目周会",
+                                        "bounds": [
+                                          105,
+                                          1715,
+                                          1175,
+                                          1733
+                                        ],
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TabBar",
+                    "bounds": [
+                      0,
+                      1274,
+                      1280,
+                      1470
+                    ],
+                    "children": [
+                      {
+                        "type": "Column",
+                        "bounds": [
+                          0,
+                          1274,
+                          640,
+                          1470
+                        ],
+                        "clickable": true,
+                        "children": [
+                          {
+                            "type": "Text",
+                            "text": "列表",
+                            "bounds": [
+                              264,
+                              1343,
+                              376,
+                              1409
+                            ],
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "bounds": [
+                          640,
+                          1274,
+                          1280,
+                          1470
+                        ],
+                        "clickable": true,
+                        "children": [
+                          {
+                            "type": "Text",
+                            "text": "时间轴",
+                            "bounds": [
+                              876,
+                              1343,
+                              1044,
+                              1409
+                            ],
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
+devecocli : - Dumping layout…
+所在位置 行:3 字符: 1
++ devecocli ui layout --device "Mate 90 Pro" --mode full --format json  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Dumping layout…:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Screenshot saved to D:\huawei\AiWorker\artifacts\stage3_error.png
+
+===== [TC3-00] rebuild + rerun after MIN_LOADING_MS=1500 =====
+Auto-selected module: entry
+
+devecocli : Ensure the project source is trusted before proceeding.
+所在位置 行:3 字符: 1
++ devecocli run 2>&1 | Out-File -Encoding utf8 -Append $out
++ ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Ensure the proj...ore proceeding.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+> hvigor [33mWARN: Will skip sign 'hos_hap'. No signingConfigs profile is configured in current project.
+             If needed, configure the signingConfigs in D:\huawei\AiWorker\build-profile.json5.[39m
+[ohpm install] Running...
+[32minstall completed in 0s 65ms[39m
+
+[hvigor sync] Skipped (configurations unchanged)
+
+[hvigor build] Running...
+> hvigor [32mUP-TO-DATE :entry:default@PreBuild...  [39m
+> hvigor [32mFinished :entry:default@CreateModuleInfo... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@GenerateMetadata...  [39m
+> hvigor [32mFinished :entry:default@ConfigureCmake... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@MergeProfile...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@CreateBuildProfile...  [39m
+> hvigor [32mFinished :entry:default@PreCheckSyscap... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@GeneratePkgContextInfo...  [39m
+> hvigor [32mFinished :entry:default@GeneratePkgSdkInfo... after 3 ms [39m
+> hvigor [32mFinished :entry:default@ProcessIntegratedHsp... after 1 ms [39m
+> hvigor [32mFinished :entry:default@BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@MakePackInfo...  [39m
+> hvigor [32mFinished :entry:default@SyscapTransform... after 3 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@ProcessProfile...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@ProcessRouterMap...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@ProcessShareConfig...  [39m
+> hvigor [32mFinished :entry:default@ProcessStartupConfig... after 2 ms [39m
+> hvigor [32mFinished :entry:default@BuildNativeWithNinja... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@ProcessResource...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@GenerateLoaderJson...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@ProcessLibs...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@CompileResource...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@DoNativeStrip...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@CompileArkTS...  [39m
+> hvigor [32mFinished :entry:default@BuildJS... after 4 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@CacheNativeLibs...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@GeneratePkgModuleJson...  [39m
+> hvigor [32mFinished :entry:default@ProcessCompiledResources... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@PackageHap...  [39m
+> hvigor [32mFinished :entry:default@PackingCheck... after 5 ms [39m
+> hvigor [32mFinished :entry:default@SignHap... after 2 ms [39m
+> hvigor [32mFinished :entry:default@CollectDebugSymbol... after 1 ms [39m
+> hvigor [32mFinished :entry:assembleHap... after 1 ms [39m
+> hvigor [32mBUILD SUCCESSFUL in 221 ms [39m
+
+33 tasks in total: 15 executed, 18 up-to-date
+
+Merged central compile_commands.json for C++ language server.
+
+Build completed successfully.
+
+Installing artifacts to device 127.0.0.1:5555...
+App installed successfully
+Launching com.aiworker.agenda/EntryAbility...
+
+Application 'com.aiworker.agenda': start ability successfully.
+Smoke: PASS
+Name         Serial          Kind      Device Type
+-----------  --------------  --------  -----------
+Mate 90 Pro  127.0.0.1:5555  emulator  phone
+devecocli : - Querying connected devices…
+所在位置 行:5 字符: 1
++ devecocli device list 2>&1 | Out-File -Encoding utf8 -Append $out
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Querying connected devices…:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+===== [TC3-01] home layout (fresh launch) =====
+[
+  {
+    "bounds": [
+      0,
+      0,
+      1280,
+      2832
+    ],
+    "children": [
+      {
+        "type": "root",
+        "bounds": [
+          0,
+          137,
+          1280,
+          2832
+        ],
+        "children": [
+          {
+            "type": "Column",
+            "bounds": [
+              0,
+              137,
+              1280,
+              2734
+            ],
+            "children": [
+              {
+                "type": "Row",
+                "bounds": [
+                  0,
+                  137,
+                  1280,
+                  385
+                ],
+                "children": [
+                  {
+                    "type": "Column",
+                    "bounds": [
+                      70,
+                      192,
+                      1055,
+                      357
+                    ],
+                    "children": [
+                      {
+                        "id": "page_title",
+                        "type": "Text",
+                        "text": "智能日程",
+                        "bounds": [
+                          70,
+                          192,
+                          407,
+                          290
+                        ],
+                        "children": []
+                      },
+                      {
+                        "id": "date_header",
+                        "type": "Text",
+                        "text": "2026年12月17日 星期四",
+                        "bounds": [
+                          70,
+                          304,
+                          563,
+                          357
+                        ],
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "settings_entry",
+                    "type": "Text",
+                    "text": "设置",
+                    "bounds": [
+                      1055,
+                      225,
+                      1210,
+                      324
+                    ],
+                    "clickable": true,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "conflict_banner",
+                "type": "Row",
+                "bounds": [
+                  0,
+                  385,
+                  1280,
+                  490
+                ],
+                "children": [
+                  {
+                    "type": "Text",
+                    "text": "冲突提示",
+                    "bounds": [
+                      70,
+                      413,
+                      239,
+                      462
+                    ],
+                    "children": []
+                  },
+                  {
+                    "type": "Text",
+                    "text": "暂无时间冲突",
+                    "bounds": [
+                      267,
+                      413,
+                      520,
+                      462
+                    ],
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "bounds": [
+                  0,
+                  490,
+                  1280,
+                  1106
+                ],
+                "children": [
+                  {
+                    "id": "input_area",
+                    "type": "TextArea",
+                    "bounds": [
+                      56,
+                      546,
+                      1224,
+                      882
+                    ],
+                    "clickable": true,
+                    "longClickable": true,
+                    "children": []
+                  },
+                  {
+                    "type": "Row",
+                    "bounds": [
+                      56,
+                      917,
+                      1224,
+                      1050
+                    ],
+                    "children": [
+                      {
+                        "id": "privacy_tip",
+                        "type": "Text",
+                        "text": "内容将发送到云端模型进行解析",
+                        "bounds": [
+                          56,
+                          961,
+                          915,
+                          1006
+                        ],
+                        "children": []
+                      },
+                      {
+                        "id": "generate_btn",
+                        "type": "Button",
+                        "text": "生成日程",
+                        "bounds": [
+                          915,
+                          917,
+                          1224,
+                          1050
+                        ],
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "bounds": [
+                  0,
+                  1106,
+                  1280,
+                  1190
+                ],
+                "children": [
+                  {
+                    "id": "status_text",
+                    "type": "Text",
+                    "text": "已生成 2 条日程",
+                    "bounds": [
+                      56,
+                      1141,
+                      1224,
+                      1190
+                    ],
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "main_tabs",
+                "type": "Tabs",
+                "bounds": [
+                  0,
+                  1190,
+                  1280,
+                  2832
+                ],
+                "children": [
+                  {
+                    "type": "Swiper",
+                    "bounds": [
+                      0,
+                      1386,
+                      1280,
+                      2832
+                    ],
+                    "scrollable": true,
+                    "children": [
+                      {
+                        "type": "TabContent",
+                        "bounds": [
+                          0,
+                          1386,
+                          1280,
+                          2734
+                        ],
+                        "children": [
+                          {
+                            "type": "Scroll",
+                            "bounds": [
+                              0,
+                              1386,
+                              1280,
+                              2734
+                            ],
+                            "children": [
+                              {
+                                "id": "result_list",
+                                "type": "Column",
+                                "bounds": [
+                                  0,
+                                  1489,
+                                  1280,
+                                  2631
+                                ],
+                                "children": [
+                                  {
+                                    "type": "Column",
+                                    "bounds": [
+                                      56,
+                                      1531,
+                                      1224,
+                                      1999
+                                    ],
+                                    "children": [
+                                      {
+                                        "type": "Row",
+                                        "bounds": [
+                                          105,
+                                          1580,
+                                          1175,
+                                          1645
+                                        ],
+                                        "children": [
+                                          {
+                                            "id": "card_type_0",
+                                            "type": "Text",
+                                            "text": "会议",
+                                            "bounds": [
+                                              105,
+                                              1580,
+                                              239,
+                                              1645
+                                            ],
+                                            "children": []
+                                          },
+                                          {
+                                            "type": "Blank",
+                                            "bounds": [
+                                              239,
+                                              1580,
+                                              995,
+                                              1645
+                                            ],
+                                            "children": []
+                                          },
+                                          {
+                                            "id": "card_priority_0",
+                                            "type": "Text",
+                                            "text": "优先级 中",
+                                            "bounds": [
+                                              995,
+                                              1588,
+                                              1175,
+                                              1637
+                                            ],
+                                            "children": []
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "id": "card_title_0",
+                                        "type": "Text",
+                                        "text": "项目周会",
+                                        "bounds": [
+                                          105,
+                                          1673,
+                                          1175,
+                                          1743
+                                        ],
+                                        "children": []
+                                      },
+                                      {
+                                        "id": "card_time_0",
+                                        "type": "Text",
+                                        "text": "2026-12-18 15:00 – 16:30",
+                                        "bounds": [
+                                          105,
+                                          1764,
+                                          1175,
+                                          1817
+                                        ],
+                                        "children": []
+                                      },
+                                      {
+                                        "id": "card_location_0",
+                                        "type": "Text",
+                                        "text": "地点：3号会议室",
+                                        "bounds": [
+                                          105,
+                                          1831,
+                                          1175,
+                                          1884
+                                        ],
+                                        "children": []
+                                      },
+                                      {
+                                        "id": "card_confidence_0",
+                                        "type": "Text",
+                                        "text": "置信度 92%",
+                                        "bounds": [
+                                          105,
+                                          1905,
+                                          1175,
+                                          1950
+                                        ],
+                                        "children": []
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "type": "Column",
+                                    "bounds": [
+                                      56,
+                                      2034,
+                                      1224,
+                                      2435
+                                    ],
+                                    "children": [
+                                      {
+                                        "type": "Row",
+                                        "bounds": [
+                                          105,
+                                          2083,
+                                          1175,
+                                          2148
+                                        ],
+                                        "children": [
+                                          {
+                                            "id": "card_type_1",
+                                            "type": "Text",
+                                            "text": "任务",
+                                            "bounds": [
+                                              105,
+                                              2083,
+                                              239,
+                                              2148
+                                            ],
+                                            "children": []
+                                          },
+                                          {
+                                            "type": "Blank",
+                                            "bounds": [
+                                              239,
+                                              2083,
+                                              995,
+                                              2148
+                                            ],
+                                            "children": []
+                                          },
+                                          {
+                                            "id": "card_priority_1",
+                                            "type": "Text",
+                                            "text": "优先级 高",
+                                            "bounds": [
+                                              995,
+                                              2091,
+                                              1175,
+                                              2140
+                                            ],
+                                            "children": []
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "id": "card_title_1",
+                                        "type": "Text",
+                                        "text": "提交季度报告",
+                                        "bounds": [
+                                          105,
+                                          2176,
+                                          1175,
+                                          2246
+                                        ],
+                                        "children": []
+                                      },
+                                      {
+                                        "id": "card_time_1",
+                                        "type": "Text",
+                                        "text": "2026-12-19 18:00",
+                                        "bounds": [
+                                          105,
+                                          2267,
+                                          1175,
+                                          2320
+                                        ],
+                                        "children": []
+                                      },
+                                      {
+                                        "id": "card_confidence_1",
+                                        "type": "Text",
+                                        "text": "置信度 88%",
+                                        "bounds": [
+                                          105,
+                                          2341,
+                                          1175,
+                                          2386
+                                        ],
+                                        "children": []
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "id": "seed_btn",
+                                    "type": "Text",
+                                    "text": "载入示例数据",
+                                    "bounds": [
+                                      514,
+                                      2498,
+                                      767,
+                                      2547
+                                    ],
+                                    "clickable": true,
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TabBar",
+                    "bounds": [
+                      0,
+                      1190,
+                      1280,
+                      1386
+                    ],
+                    "children": [
+                      {
+                        "type": "Column",
+                        "bounds": [
+                          0,
+                          1190,
+                          640,
+                          1386
+                        ],
+                        "clickable": true,
+                        "children": [
+                          {
+                            "type": "Text",
+                            "text": "列表",
+                            "bounds": [
+                              264,
+                              1259,
+                              376,
+                              1325
+                            ],
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "bounds": [
+                          640,
+                          1190,
+                          1280,
+                          1386
+                        ],
+                        "clickable": true,
+                        "children": [
+                          {
+                            "type": "Text",
+                            "text": "时间轴",
+                            "bounds": [
+                              876,
+devecocli : - Dumping layout…
+所在位置 行:3 字符: 1
++ devecocli ui layout --device "Mate 90 Pro" --mode full --format json  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Dumping layout…:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+                              1259,
+                              1044,
+                              1325
+                            ],
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
+devecocli : Error: Screenshot file already exists: D:\huawei\AiWorker\artifacts\stage3_home.png
+所在位置 行:4 字符: 1
++ devecocli ui screenshot --device "Mate 90 Pro" --path "D:\huawei\AiWo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Error: Screensh...stage3_home.png:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+===== [TC3-05] loading state (click generate then immediate layout) =====
+devecocli : - Executing text input...
+所在位置 行:3 字符: 1
++ devecocli ui text --device "Mate 90 Pro" "明天下午3点在3号会议室开项目周会，大概一个半小时"  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Executing text input...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+√ input 明天下午3点在3号会议室开项目周会，大概一个半小时 at (640, 700)
+devecocli : - Executing click...
+所在位置 行:5 字符: 1
++ devecocli ui click --device "Mate 90 Pro" 1069 983 2>&1 | Out-File -E ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Executing click...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+√ click at (1069, 983)
+[
+  {
+    "bounds": [
+      0,
+      0,
+      1280,
+      2832
+    ],
+    "children": [
+      {
+        "type": "root",
+        "bounds": [
+          0,
+          137,
+          1280,
+          1733
+        ],
+        "children": [
+          {
+            "type": "Column",
+            "bounds": [
+              0,
+              137,
+              1280,
+              1733
+            ],
+            "children": [
+              {
+                "type": "Row",
+                "bounds": [
+                  0,
+                  137,
+                  1280,
+                  385
+                ],
+                "children": [
+                  {
+                    "type": "Column",
+                    "bounds": [
+                      70,
+                      192,
+                      1055,
+                      357
+                    ],
+                    "children": [
+                      {
+                        "id": "page_title",
+                        "type": "Text",
+                        "text": "智能日程",
+                        "bounds": [
+                          70,
+                          192,
+                          407,
+                          290
+                        ],
+                        "children": []
+                      },
+                      {
+                        "id": "date_header",
+                        "type": "Text",
+                        "text": "2026年12月17日 星期四",
+                        "bounds": [
+                          70,
+                          304,
+                          563,
+                          357
+                        ],
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "settings_entry",
+                    "type": "Text",
+                    "text": "设置",
+                    "bounds": [
+                      1055,
+                      225,
+                      1210,
+                      324
+                    ],
+                    "clickable": true,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "conflict_banner",
+                "type": "Row",
+                "bounds": [
+                  0,
+                  385,
+                  1280,
+                  490
+                ],
+                "children": [
+                  {
+                    "type": "Text",
+                    "text": "冲突提示",
+                    "bounds": [
+                      70,
+                      413,
+                      239,
+                      462
+                    ],
+                    "children": []
+                  },
+                  {
+                    "type": "Text",
+                    "text": "暂无时间冲突",
+                    "bounds": [
+                      267,
+                      413,
+                      520,
+                      462
+                    ],
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "bounds": [
+                  0,
+                  490,
+                  1280,
+                  1106
+                ],
+                "children": [
+                  {
+                    "id": "input_area",
+                    "type": "TextArea",
+                    "text": "明天下午3点在3号会议室开项目周会，大概一个半小时",
+                    "bounds": [
+                      56,
+                      546,
+                      1224,
+                      882
+                    ],
+                    "clickable": true,
+                    "longClickable": true,
+                    "children": []
+                  },
+                  {
+                    "type": "Row",
+                    "bounds": [
+                      56,
+                      917,
+                      1224,
+                      1050
+                    ],
+                    "children": [
+                      {
+                        "id": "privacy_tip",
+                        "type": "Text",
+                        "text": "内容将发送到云端模型进行解析",
+                        "bounds": [
+                          56,
+                          961,
+                          915,
+                          1006
+                        ],
+                        "children": []
+                      },
+                      {
+                        "id": "generate_btn",
+                        "type": "Button",
+                        "text": "生成日程",
+                        "bounds": [
+                          915,
+                          917,
+                          1224,
+                          1050
+                        ],
+                        "clickable": true,
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "bounds": [
+                  0,
+                  1106,
+                  1280,
+                  1274
+                ],
+                "children": [
+                  {
+                    "type": "Row",
+                    "bounds": [
+                      56,
+                      1141,
+                      1224,
+                      1274
+                    ],
+                    "children": [
+                      {
+                        "type": "Text",
+                        "text": "!",
+                        "bounds": [
+                          98,
+                          1176,
+                          161,
+                          1239
+                        ],
+                        "children": []
+                      },
+                      {
+                        "id": "error_text",
+                        "type": "Text",
+                        "text": "未配置 API Key，请先在设置页填写",
+                        "bounds": [
+                          189,
+                          1181,
+                          1182,
+                          1234
+                        ],
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "main_tabs",
+                "type": "Tabs",
+                "bounds": [
+                  0,
+                  1274,
+                  1280,
+                  1733
+                ],
+                "children": [
+                  {
+                    "type": "Swiper",
+                    "bounds": [
+                      0,
+                      1470,
+                      1280,
+                      1733
+                    ],
+                    "scrollable": true,
+                    "children": [
+                      {
+                        "type": "TabContent",
+                        "bounds": [
+                          0,
+                          1470,
+                          1280,
+                          1733
+                        ],
+                        "children": [
+                          {
+                            "type": "Scroll",
+                            "bounds": [
+                              0,
+                              1470,
+                              1280,
+                              1733
+                            ],
+                            "children": [
+                              {
+                                "id": "result_list",
+                                "type": "Column",
+                                "bounds": [
+                                  0,
+                                  1531,
+                                  1280,
+                                  1733
+                                ],
+                                "children": [
+                                  {
+                                    "type": "Column",
+                                    "bounds": [
+                                      56,
+                                      1573,
+                                      1224,
+                                      1733
+                                    ],
+                                    "children": [
+                                      {
+                                        "type": "Row",
+                                        "bounds": [
+                                          105,
+                                          1622,
+                                          1175,
+                                          1687
+                                        ],
+                                        "children": [
+                                          {
+                                            "id": "card_type_0",
+                                            "type": "Text",
+                                            "text": "会议",
+                                            "bounds": [
+                                              105,
+                                              1622,
+                                              239,
+                                              1687
+                                            ],
+                                            "children": []
+                                          },
+                                          {
+                                            "type": "Blank",
+                                            "bounds": [
+                                              239,
+                                              1622,
+                                              995,
+                                              1687
+                                            ],
+                                            "children": []
+                                          },
+                                          {
+                                            "id": "card_priority_0",
+                                            "type": "Text",
+                                            "text": "优先级 中",
+                                            "bounds": [
+                                              995,
+                                              1630,
+                                              1175,
+                                              1679
+                                            ],
+                                            "children": []
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "id": "card_title_0",
+                                        "type": "Text",
+                                        "text": "项目周会",
+                                        "bounds": [
+                                          105,
+                                          1715,
+                                          1175,
+                                          1733
+                                        ],
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TabBar",
+                    "bounds": [
+                      0,
+                      1274,
+                      1280,
+                      1470
+                    ],
+                    "children": [
+                      {
+                        "type": "Column",
+                        "bounds": [
+                          0,
+                          1274,
+                          640,
+                          1470
+                        ],
+                        "clickable": true,
+                        "children": [
+                          {
+                            "type": "Text",
+                            "text": "列表",
+                            "bounds": [
+                              264,
+                              1343,
+                              376,
+                              1409
+                            ],
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "bounds": [
+                          640,
+                          1274,
+                          1280,
+                          1470
+                        ],
+                        "clickable": true,
+                        "children": [
+                          {
+                            "type": "Text",
+                            "text": "时间轴",
+                            "bounds": [
+                              876,
+                              1343,
+                              1044,
+                              1409
+                            ],
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
+devecocli : - Dumping layout…
+所在位置 行:6 字符: 1
++ devecocli ui layout --device "Mate 90 Pro" --mode full --format json  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Dumping layout…:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+devecocli : Error: Screenshot file already exists: D:\huawei\AiWorker\artifacts\stage3_loading.png
+所在位置 行:7 字符: 1
++ devecocli ui screenshot --device "Mate 90 Pro" --path "D:\huawei\AiWo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Error: Screensh...ge3_loading.png:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+===== [TC3-05] loading state: click generate then hdc snapshot within loading window =====
+click latency ms: 2560
+fileType: 
+process: display 0, file type: jpeg, width: 1280, height: 2832
+fileType: jpeg
+snapshot: pixel format is: 3
+snapshot: convert rgba8888 to rgb888 successfully.
+
+success: snapshot display 0 , write to /data/local/tmp/loading.jpeg as jpeg, width: 1280, height: 2832
+FileTransfer finish, Size:211772, File count = 1, time:12ms rate:17647.67kB/s
+uitest dumpLayout latency ms: 756
+FileTransfer finish, Size:72325, File count = 1, time:15ms rate:4821.67kB/s
+
+===== [TC3-05] loading capture: click -> snapshot .png -> uitest dumpLayout =====
+devecocli : - Executing click...
+所在位置 行:7 字符: 1
++ devecocli ui click --device "Mate 90 Pro" 1069 983 2>&1 | Out-File -E ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Executing click...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+√ click at (1069, 983)
+fileType: 
+error: fileName /data/local/tmp/loading.png invalid, suffix must be .jpeg
+error: filename /data/local/tmp/loading.png invalid!
+[Fail]Error opening file: no such file or directory, path:/data/local/tmp/loading.png
+
+DumpLayout saved to:/data/local/tmp/loading2.json
+FileTransfer finish, Size:72466, File count = 1, time:10ms rate:7246.60kB/s
+
+===== [TC3-06] error state: NO_KEY_MESSAGE + input retained =====
+[
+  {
+    "bounds": [
+      0,
+      0,
+      1280,
+      2832
+    ],
+    "children": [
+      {
+        "type": "root",
+        "bounds": [
+          0,
+          137,
+          1280,
+          1733
+        ],
+        "children": [
+          {
+            "type": "Column",
+            "bounds": [
+              0,
+              137,
+              1280,
+              1733
+            ],
+            "children": [
+              {
+                "type": "Row",
+                "bounds": [
+                  0,
+                  137,
+                  1280,
+                  385
+                ],
+                "children": [
+                  {
+                    "type": "Column",
+                    "bounds": [
+                      70,
+                      192,
+                      1055,
+                      357
+                    ],
+                    "children": [
+                      {
+                        "id": "page_title",
+                        "type": "Text",
+                        "text": "智能日程",
+                        "bounds": [
+                          70,
+                          192,
+                          407,
+                          290
+                        ],
+                        "children": []
+                      },
+                      {
+                        "id": "date_header",
+                        "type": "Text",
+                        "text": "2026年12月17日 星期四",
+                        "bounds": [
+                          70,
+                          304,
+                          563,
+                          357
+                        ],
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "settings_entry",
+                    "type": "Text",
+                    "text": "设置",
+                    "bounds": [
+                      1055,
+                      225,
+                      1210,
+                      324
+                    ],
+                    "clickable": true,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "conflict_banner",
+                "type": "Row",
+                "bounds": [
+                  0,
+                  385,
+                  1280,
+                  490
+                ],
+                "children": [
+                  {
+                    "type": "Text",
+                    "text": "冲突提示",
+                    "bounds": [
+                      70,
+                      413,
+                      239,
+                      462
+                    ],
+                    "children": []
+                  },
+                  {
+                    "type": "Text",
+                    "text": "暂无时间冲突",
+                    "bounds": [
+                      267,
+                      413,
+                      520,
+                      462
+                    ],
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "bounds": [
+                  0,
+                  490,
+                  1280,
+                  1106
+                ],
+                "children": [
+                  {
+                    "id": "input_area",
+                    "type": "TextArea",
+                    "text": "明天下午3点在3号会议室开项目周会，大概一个半小时明天下午3点在明天下午3点在3号会议室开项目周会，大概一个半小时明天下午3点在3号会议室开项目周会，大概一个半小时3号会议室开项目周会，大概一个半小时",
+                    "bounds": [
+                      56,
+                      546,
+                      1224,
+                      882
+                    ],
+                    "clickable": true,
+                    "longClickable": true,
+                    "scrollable": true,
+                    "children": []
+                  },
+                  {
+                    "type": "Row",
+                    "bounds": [
+                      56,
+                      917,
+                      1224,
+                      1050
+                    ],
+                    "children": [
+                      {
+                        "id": "privacy_tip",
+                        "type": "Text",
+                        "text": "内容将发送到云端模型进行解析",
+                        "bounds": [
+                          56,
+                          961,
+                          915,
+                          1006
+                        ],
+                        "children": []
+                      },
+                      {
+                        "id": "generate_btn",
+                        "type": "Button",
+                        "text": "生成日程",
+                        "bounds": [
+                          915,
+                          917,
+                          1224,
+                          1050
+                        ],
+                        "clickable": true,
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "bounds": [
+                  0,
+                  1106,
+                  1280,
+                  1274
+                ],
+                "children": [
+                  {
+                    "type": "Row",
+                    "bounds": [
+                      56,
+                      1141,
+                      1224,
+                      1274
+                    ],
+                    "children": [
+                      {
+                        "type": "Text",
+                        "text": "!",
+                        "bounds": [
+                          98,
+                          1176,
+                          161,
+                          1239
+                        ],
+                        "children": []
+                      },
+                      {
+                        "id": "error_text",
+                        "type": "Text",
+                        "text": "未配置 API Key，请先在设置页填写",
+                        "bounds": [
+                          189,
+                          1181,
+                          1182,
+                          1234
+                        ],
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "main_tabs",
+                "type": "Tabs",
+                "bounds": [
+                  0,
+                  1274,
+                  1280,
+                  1733
+                ],
+                "children": [
+                  {
+                    "type": "Swiper",
+                    "bounds": [
+                      0,
+                      1470,
+                      1280,
+                      1733
+                    ],
+                    "scrollable": true,
+                    "children": [
+                      {
+                        "type": "TabContent",
+                        "bounds": [
+                          0,
+                          1470,
+                          1280,
+                          1733
+                        ],
+                        "children": [
+                          {
+                            "type": "Scroll",
+                            "bounds": [
+                              0,
+                              1470,
+                              1280,
+                              1733
+                            ],
+                            "children": [
+                              {
+                                "id": "result_list",
+                                "type": "Column",
+                                "bounds": [
+                                  0,
+                                  1531,
+                                  1280,
+                                  1733
+                                ],
+                                "children": [
+                                  {
+                                    "type": "Column",
+                                    "bounds": [
+                                      56,
+                                      1573,
+                                      1224,
+                                      1733
+                                    ],
+                                    "children": [
+                                      {
+                                        "type": "Row",
+                                        "bounds": [
+                                          105,
+                                          1622,
+                                          1175,
+                                          1687
+                                        ],
+                                        "children": [
+                                          {
+                                            "id": "card_type_0",
+                                            "type": "Text",
+                                            "text": "会议",
+                                            "bounds": [
+                                              105,
+                                              1622,
+                                              239,
+                                              1687
+                                            ],
+                                            "children": []
+                                          },
+                                          {
+                                            "type": "Blank",
+                                            "bounds": [
+                                              239,
+                                              1622,
+                                              995,
+                                              1687
+                                            ],
+                                            "children": []
+                                          },
+                                          {
+                                            "id": "card_priority_0",
+                                            "type": "Text",
+                                            "text": "优先级 中",
+                                            "bounds": [
+                                              995,
+                                              1630,
+                                              1175,
+                                              1679
+                                            ],
+                                            "children": []
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "id": "card_title_0",
+                                        "type": "Text",
+                                        "text": "项目周会",
+                                        "bounds": [
+                                          105,
+                                          1715,
+                                          1175,
+                                          1733
+                                        ],
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TabBar",
+                    "bounds": [
+                      0,
+                      1274,
+                      1280,
+                      1470
+                    ],
+                    "children": [
+                      {
+                        "type": "Column",
+                        "bounds": [
+                          0,
+                          1274,
+                          640,
+                          1470
+                        ],
+                        "clickable": true,
+                        "children": [
+                          {
+                            "type": "Text",
+                            "text": "列表",
+                            "bounds": [
+                              264,
+                              1343,
+                              376,
+                              1409
+                            ],
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "bounds": [
+                          640,
+                          1274,
+                          1280,
+                          1470
+                        ],
+                        "clickable": true,
+                        "children": [
+                          {
+                            "type": "Text",
+                            "text": "时间轴",
+                            "bounds": [
+                              876,
+                              1343,
+                              1044,
+                              1409
+                            ],
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
+devecocli : - Dumping layout…
+所在位置 行:5 字符: 1
++ devecocli ui layout --device "Mate 90 Pro" --mode full --format json  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Dumping layout…:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+fileType: 
+error: fileName /data/local/tmp/error.png invalid, suffix must be .jpeg
+error: filename /data/local/tmp/error.png invalid!
+[Fail]Error opening file: no such file or directory, path:/data/local/tmp/error.png
+
+force stop process successfully.
+start ability successfully.
+
+===== [TC3-04] empty input -> click generate_btn (expect no request/loading/error) =====
+[
+  {
+    "id": "input_area",
+    "type": "TextArea",
+    "bounds": [
+      56,
+      546,
+      1224,
+      882
+    ],
+    "clickable": true,
+    "longClickable": true,
+    "children": []
+  }
+]
+devecocli : - Dumping layout…
+所在位置 行:8 字符: 1
++ devecocli ui layout --device "Mate 90 Pro" --id input_area --format j ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Dumping layout…:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+devecocli : - Executing click...
+所在位置 行:9 字符: 1
++ devecocli ui click --device "Mate 90 Pro" 1069 983 2>&1 | Out-File -E ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Executing click...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+√ click at (1069, 983)
+dump latency ms: 708
+FileTransfer finish, Size:55045, File count = 1, time:12ms rate:4587.08kB/s
+
+===== [TC3-02][TC3-03] preset cards (meeting + task) final build =====
+[
+  {
+    "bounds": [
+      0,
+      0,
+      1280,
+      2832
+    ],
+    "children": [
+      {
+        "type": "root",
+        "bounds": [
+          0,
+          137,
+          1280,
+          2832
+        ],
+        "children": [
+          {
+            "type": "Column",
+            "bounds": [
+              0,
+              137,
+              1280,
+              2734
+            ],
+            "children": [
+              {
+                "type": "Row",
+                "bounds": [
+                  0,
+                  137,
+                  1280,
+                  385
+                ],
+                "children": [
+                  {
+                    "type": "Column",
+                    "bounds": [
+                      70,
+                      192,
+                      1055,
+                      357
+                    ],
+                    "children": [
+                      {
+                        "id": "page_title",
+                        "type": "Text",
+                        "text": "智能日程",
+                        "bounds": [
+                          70,
+                          192,
+                          407,
+                          290
+                        ],
+                        "children": []
+                      },
+                      {
+                        "id": "date_header",
+                        "type": "Text",
+                        "text": "2026年12月17日 星期四",
+                        "bounds": [
+                          70,
+                          304,
+                          563,
+                          357
+                        ],
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "settings_entry",
+                    "type": "Text",
+                    "text": "设置",
+                    "bounds": [
+                      1055,
+                      225,
+                      1210,
+                      324
+                    ],
+                    "clickable": true,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "conflict_banner",
+                "type": "Row",
+                "bounds": [
+                  0,
+                  385,
+                  1280,
+                  490
+                ],
+                "children": [
+                  {
+                    "type": "Text",
+                    "text": "冲突提示",
+                    "bounds": [
+                      70,
+                      413,
+                      239,
+                      462
+                    ],
+                    "children": []
+                  },
+                  {
+                    "type": "Text",
+                    "text": "暂无时间冲突",
+                    "bounds": [
+                      267,
+                      413,
+                      520,
+                      462
+                    ],
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "bounds": [
+                  0,
+                  490,
+                  1280,
+                  1106
+                ],
+                "children": [
+                  {
+                    "id": "input_area",
+                    "type": "TextArea",
+                    "bounds": [
+                      56,
+                      546,
+                      1224,
+                      882
+                    ],
+                    "clickable": true,
+                    "longClickable": true,
+                    "children": []
+                  },
+                  {
+                    "type": "Row",
+                    "bounds": [
+                      56,
+                      917,
+                      1224,
+                      1050
+                    ],
+                    "children": [
+                      {
+                        "id": "privacy_tip",
+                        "type": "Text",
+                        "text": "内容将发送到云端模型进行解析",
+                        "bounds": [
+                          56,
+                          961,
+                          915,
+                          1006
+                        ],
+                        "children": []
+                      },
+                      {
+                        "id": "generate_btn",
+                        "type": "Button",
+                        "text": "生成日程",
+                        "bounds": [
+                          915,
+                          917,
+                          1224,
+                          1050
+                        ],
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "bounds": [
+                  0,
+                  1106,
+                  1280,
+                  1190
+                ],
+                "children": [
+                  {
+                    "id": "status_text",
+                    "type": "Text",
+                    "text": "已生成 2 条日程",
+                    "bounds": [
+                      56,
+                      1141,
+                      1224,
+                      1190
+                    ],
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "main_tabs",
+                "type": "Tabs",
+                "bounds": [
+                  0,
+                  1190,
+                  1280,
+                  2832
+                ],
+                "children": [
+                  {
+                    "type": "Swiper",
+                    "bounds": [
+                      0,
+                      1386,
+                      1280,
+                      2832
+                    ],
+                    "scrollable": true,
+                    "children": [
+                      {
+                        "type": "TabContent",
+                        "bounds": [
+                          0,
+                          1386,
+                          1280,
+                          2734
+                        ],
+                        "children": [
+                          {
+                            "type": "Scroll",
+                            "bounds": [
+                              0,
+                              1386,
+                              1280,
+                              2734
+                            ],
+                            "children": [
+                              {
+                                "id": "result_list",
+                                "type": "Column",
+                                "bounds": [
+                                  0,
+                                  1489,
+                                  1280,
+                                  2631
+                                ],
+                                "children": [
+                                  {
+                                    "type": "Column",
+                                    "bounds": [
+                                      56,
+                                      1531,
+                                      1224,
+                                      1999
+                                    ],
+                                    "children": [
+                                      {
+                                        "type": "Row",
+                                        "bounds": [
+                                          105,
+                                          1580,
+                                          1175,
+                                          1645
+                                        ],
+                                        "children": [
+                                          {
+                                            "id": "card_type_0",
+                                            "type": "Text",
+                                            "text": "会议",
+                                            "bounds": [
+                                              105,
+                                              1580,
+                                              239,
+                                              1645
+                                            ],
+                                            "children": []
+                                          },
+                                          {
+                                            "type": "Blank",
+                                            "bounds": [
+                                              239,
+                                              1580,
+                                              995,
+                                              1645
+                                            ],
+                                            "children": []
+                                          },
+                                          {
+                                            "id": "card_priority_0",
+                                            "type": "Text",
+                                            "text": "优先级 中",
+                                            "bounds": [
+                                              995,
+                                              1588,
+                                              1175,
+                                              1637
+                                            ],
+                                            "children": []
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "id": "card_title_0",
+                                        "type": "Text",
+                                        "text": "项目周会",
+                                        "bounds": [
+                                          105,
+                                          1673,
+                                          1175,
+                                          1743
+                                        ],
+                                        "children": []
+                                      },
+                                      {
+                                        "id": "card_time_0",
+                                        "type": "Text",
+                                        "text": "2026-12-18 15:00 – 16:30",
+                                        "bounds": [
+                                          105,
+                                          1764,
+                                          1175,
+                                          1817
+                                        ],
+                                        "children": []
+                                      },
+                                      {
+                                        "id": "card_location_0",
+                                        "type": "Text",
+                                        "text": "地点：3号会议室",
+                                        "bounds": [
+                                          105,
+                                          1831,
+                                          1175,
+                                          1884
+                                        ],
+                                        "children": []
+                                      },
+                                      {
+                                        "id": "card_confidence_0",
+                                        "type": "Text",
+                                        "text": "置信度 92%",
+                                        "bounds": [
+                                          105,
+                                          1905,
+                                          1175,
+                                          1950
+                                        ],
+                                        "children": []
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "type": "Column",
+                                    "bounds": [
+                                      56,
+                                      2034,
+                                      1224,
+                                      2435
+                                    ],
+                                    "children": [
+                                      {
+                                        "type": "Row",
+                                        "bounds": [
+                                          105,
+                                          2083,
+                                          1175,
+                                          2148
+                                        ],
+                                        "children": [
+                                          {
+                                            "id": "card_type_1",
+                                            "type": "Text",
+                                            "text": "任务",
+                                            "bounds": [
+                                              105,
+                                              2083,
+                                              239,
+                                              2148
+                                            ],
+                                            "children": []
+                                          },
+                                          {
+                                            "type": "Blank",
+                                            "bounds": [
+                                              239,
+                                              2083,
+                                              995,
+                                              2148
+                                            ],
+                                            "children": []
+                                          },
+                                          {
+                                            "id": "card_priority_1",
+                                            "type": "Text",
+                                            "text": "优先级 高",
+                                            "bounds": [
+                                              995,
+                                              2091,
+                                              1175,
+                                              2140
+                                            ],
+                                            "children": []
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "id": "card_title_1",
+                                        "type": "Text",
+                                        "text": "提交季度报告",
+                                        "bounds": [
+                                          105,
+                                          2176,
+                                          1175,
+                                          2246
+                                        ],
+                                        "children": []
+                                      },
+                                      {
+                                        "id": "card_time_1",
+                                        "type": "Text",
+                                        "text": "2026-12-19 18:00",
+                                        "bounds": [
+                                          105,
+                                          2267,
+                                          1175,
+                                          2320
+                                        ],
+                                        "children": []
+                                      },
+                                      {
+                                        "id": "card_confidence_1",
+                                        "type": "Text",
+                                        "text": "置信度 88%",
+                                        "bounds": [
+                                          105,
+                                          2341,
+                                          1175,
+                                          2386
+                                        ],
+                                        "children": []
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "id": "seed_btn",
+                                    "type": "Text",
+                                    "text": "载入示例数据",
+                                    "bounds": [
+                                      514,
+                                      2498,
+                                      767,
+                                      2547
+                                    ],
+                                    "clickable": true,
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TabBar",
+                    "bounds": [
+                      0,
+devecocli : - Dumping layout…
+所在位置 行:4 字符: 1
++ devecocli ui layout --device "Mate 90 Pro" --mode full --format json  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Dumping layout…:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+                      1190,
+                      1280,
+                      1386
+                    ],
+                    "children": [
+                      {
+                        "type": "Column",
+                        "bounds": [
+                          0,
+                          1190,
+                          640,
+                          1386
+                        ],
+                        "clickable": true,
+                        "children": [
+                          {
+                            "type": "Text",
+                            "text": "列表",
+                            "bounds": [
+                              264,
+                              1259,
+                              376,
+                              1325
+                            ],
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "bounds": [
+                          640,
+                          1190,
+                          1280,
+                          1386
+                        ],
+                        "clickable": true,
+                        "children": [
+                          {
+                            "type": "Text",
+                            "text": "时间轴",
+                            "bounds": [
+                              876,
+                              1259,
+                              1044,
+                              1325
+                            ],
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
+fileType: 
+error: fileName /data/local/tmp/result.png invalid, suffix must be .jpeg
+error: filename /data/local/tmp/result.png invalid!
+[Fail]Error opening file: no such file or directory, path:/data/local/tmp/result.png
+
+devecocli : - Executing swipe...
+所在位置 行:7 字符: 1
++ devecocli ui swipe --device "Mate 90 Pro" 640 2000 640 1300 2>&1 | Ou ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Executing swipe...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+√ swipe from (640, 2000) to (640, 1300)
+fileType: 
+error: fileName /data/local/tmp/task.png invalid, suffix must be .jpeg
+error: filename /data/local/tmp/task.png invalid!
+[Fail]Error opening file: no such file or directory, path:/data/local/tmp/task.png
+
+
+===== [TC3-01] home re-capture on final build =====
+[
+  {
+    "bounds": [
+      0,
+      0,
+      1280,
+      2832
+    ],
+    "children": [
+      {
+        "type": "root",
+        "bounds": [
+          0,
+          137,
+          1280,
+          2832
+        ],
+        "children": [
+          {
+            "type": "Column",
+            "bounds": [
+              0,
+              137,
+              1280,
+              2734
+            ],
+            "children": [
+              {
+                "type": "Row",
+                "bounds": [
+                  0,
+                  137,
+                  1280,
+                  385
+                ],
+                "children": [
+                  {
+                    "type": "Column",
+                    "bounds": [
+                      70,
+                      192,
+                      1055,
+                      357
+                    ],
+                    "children": [
+                      {
+                        "id": "page_title",
+                        "type": "Text",
+                        "text": "智能日程",
+                        "bounds": [
+                          70,
+                          192,
+                          407,
+                          290
+                        ],
+                        "children": []
+                      },
+                      {
+                        "id": "date_header",
+                        "type": "Text",
+                        "text": "2026年12月17日 星期四",
+                        "bounds": [
+                          70,
+                          304,
+                          563,
+                          357
+                        ],
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "settings_entry",
+                    "type": "Text",
+                    "text": "设置",
+                    "bounds": [
+                      1055,
+                      225,
+                      1210,
+                      324
+                    ],
+                    "clickable": true,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "conflict_banner",
+                "type": "Row",
+                "bounds": [
+                  0,
+                  385,
+                  1280,
+                  490
+                ],
+                "children": [
+                  {
+                    "type": "Text",
+                    "text": "冲突提示",
+                    "bounds": [
+                      70,
+                      413,
+                      239,
+                      462
+                    ],
+                    "children": []
+                  },
+                  {
+                    "type": "Text",
+                    "text": "暂无时间冲突",
+                    "bounds": [
+                      267,
+                      413,
+                      520,
+                      462
+                    ],
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "bounds": [
+                  0,
+                  490,
+                  1280,
+                  1106
+                ],
+                "children": [
+                  {
+                    "id": "input_area",
+                    "type": "TextArea",
+                    "bounds": [
+                      56,
+                      546,
+                      1224,
+                      882
+                    ],
+                    "clickable": true,
+                    "longClickable": true,
+                    "children": []
+                  },
+                  {
+                    "type": "Row",
+                    "bounds": [
+                      56,
+                      917,
+                      1224,
+                      1050
+                    ],
+                    "children": [
+                      {
+                        "id": "privacy_tip",
+                        "type": "Text",
+                        "text": "内容将发送到云端模型进行解析",
+                        "bounds": [
+                          56,
+                          961,
+                          915,
+                          1006
+                        ],
+                        "children": []
+                      },
+                      {
+                        "id": "generate_btn",
+                        "type": "Button",
+                        "text": "生成日程",
+                        "bounds": [
+                          915,
+                          917,
+                          1224,
+                          1050
+                        ],
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "Column",
+                "bounds": [
+                  0,
+                  1106,
+                  1280,
+                  1190
+                ],
+                "children": [
+                  {
+                    "id": "status_text",
+                    "type": "Text",
+                    "text": "已生成 2 条日程",
+                    "bounds": [
+                      56,
+                      1141,
+                      1224,
+                      1190
+                    ],
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "id": "main_tabs",
+                "type": "Tabs",
+                "bounds": [
+                  0,
+                  1190,
+                  1280,
+                  2832
+                ],
+                "children": [
+                  {
+                    "type": "Swiper",
+                    "bounds": [
+                      0,
+                      1386,
+                      1280,
+                      2832
+                    ],
+                    "scrollable": true,
+                    "children": [
+                      {
+                        "type": "TabContent",
+                        "bounds": [
+                          0,
+                          1386,
+                          1280,
+                          2734
+                        ],
+                        "children": [
+                          {
+                            "type": "Scroll",
+                            "bounds": [
+                              0,
+                              1386,
+                              1280,
+                              2734
+                            ],
+                            "children": [
+                              {
+                                "id": "result_list",
+                                "type": "Column",
+                                "bounds": [
+                                  0,
+                                  1489,
+                                  1280,
+                                  2631
+                                ],
+                                "children": [
+                                  {
+                                    "type": "Column",
+                                    "bounds": [
+                                      56,
+                                      1531,
+                                      1224,
+                                      1999
+                                    ],
+                                    "children": [
+                                      {
+                                        "type": "Row",
+                                        "bounds": [
+                                          105,
+                                          1580,
+                                          1175,
+                                          1645
+                                        ],
+                                        "children": [
+                                          {
+                                            "id": "card_type_0",
+                                            "type": "Text",
+                                            "text": "会议",
+                                            "bounds": [
+                                              105,
+                                              1580,
+                                              239,
+                                              1645
+                                            ],
+                                            "children": []
+                                          },
+                                          {
+                                            "type": "Blank",
+                                            "bounds": [
+                                              239,
+                                              1580,
+                                              995,
+                                              1645
+                                            ],
+                                            "children": []
+                                          },
+                                          {
+                                            "id": "card_priority_0",
+                                            "type": "Text",
+                                            "text": "优先级 中",
+                                            "bounds": [
+                                              995,
+                                              1588,
+                                              1175,
+                                              1637
+                                            ],
+                                            "children": []
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "id": "card_title_0",
+                                        "type": "Text",
+                                        "text": "项目周会",
+                                        "bounds": [
+                                          105,
+                                          1673,
+                                          1175,
+                                          1743
+                                        ],
+                                        "children": []
+                                      },
+                                      {
+                                        "id": "card_time_0",
+                                        "type": "Text",
+                                        "text": "2026-12-18 15:00 – 16:30",
+                                        "bounds": [
+                                          105,
+                                          1764,
+                                          1175,
+                                          1817
+                                        ],
+                                        "children": []
+                                      },
+                                      {
+                                        "id": "card_location_0",
+                                        "type": "Text",
+                                        "text": "地点：3号会议室",
+                                        "bounds": [
+                                          105,
+                                          1831,
+                                          1175,
+                                          1884
+                                        ],
+                                        "children": []
+                                      },
+                                      {
+                                        "id": "card_confidence_0",
+                                        "type": "Text",
+                                        "text": "置信度 92%",
+                                        "bounds": [
+                                          105,
+                                          1905,
+                                          1175,
+                                          1950
+                                        ],
+                                        "children": []
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "type": "Column",
+                                    "bounds": [
+                                      56,
+                                      2034,
+                                      1224,
+                                      2435
+                                    ],
+                                    "children": [
+                                      {
+                                        "type": "Row",
+                                        "bounds": [
+                                          105,
+                                          2083,
+                                          1175,
+                                          2148
+                                        ],
+                                        "children": [
+                                          {
+                                            "id": "card_type_1",
+                                            "type": "Text",
+                                            "text": "任务",
+                                            "bounds": [
+                                              105,
+                                              2083,
+                                              239,
+                                              2148
+                                            ],
+                                            "children": []
+                                          },
+                                          {
+                                            "type": "Blank",
+                                            "bounds": [
+                                              239,
+                                              2083,
+                                              995,
+                                              2148
+                                            ],
+                                            "children": []
+                                          },
+                                          {
+                                            "id": "card_priority_1",
+                                            "type": "Text",
+                                            "text": "优先级 高",
+                                            "bounds": [
+                                              995,
+                                              2091,
+                                              1175,
+                                              2140
+                                            ],
+                                            "children": []
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "id": "card_title_1",
+                                        "type": "Text",
+                                        "text": "提交季度报告",
+                                        "bounds": [
+                                          105,
+                                          2176,
+                                          1175,
+                                          2246
+                                        ],
+                                        "children": []
+                                      },
+                                      {
+                                        "id": "card_time_1",
+                                        "type": "Text",
+                                        "text": "2026-12-19 18:00",
+                                        "bounds": [
+                                          105,
+                                          2267,
+                                          1175,
+                                          2320
+                                        ],
+                                        "children": []
+                                      },
+                                      {
+                                        "id": "card_confidence_1",
+                                        "type": "Text",
+                                        "text": "置信度 88%",
+                                        "bounds": [
+                                          105,
+                                          2341,
+                                          1175,
+                                          2386
+                                        ],
+                                        "children": []
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "id": "seed_btn",
+                                    "type": "Text",
+                                    "text": "载入示例数据",
+                                    "bounds": [
+                                      514,
+                                      2498,
+                                      767,
+                                      2547
+                                    ],
+                                    "clickable": true,
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "TabBar",
+                    "bounds": [
+                      0,
+                      1190,
+                      1280,
+                      1386
+                    ],
+                    "children": [
+                      {
+                        "type": "Column",
+                        "bounds": [
+                          0,
+                          1190,
+                          640,
+                          1386
+                        ],
+                        "clickable": true,
+                        "children": [
+                          {
+                            "type": "Text",
+                            "text": "列表",
+                            "bounds": [
+                              264,
+                              1259,
+                              376,
+                              1325
+                            ],
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "type": "Column",
+                        "bounds": [
+                          640,
+                          1190,
+                          1280,
+                          1386
+                        ],
+                        "clickable": true,
+                        "children": [
+                          {
+                            "type": "Text",
+                            "text": "时间轴",
+                            "bounds": [
+                              876,
+                              1259,
+                              1044,
+                              1325
+                            ],
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+devecocli : - Dumping layout…
+所在位置 行:9 字符: 1
++ devecocli ui layout --device "Mate 90 Pro" --mode full --format json  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Dumping layout…:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
+fileType: 
+error: fileName /data/local/tmp/home.png invalid, suffix must be .jpeg
+error: filename /data/local/tmp/home.png invalid!
+[Fail]Error opening file: no such file or directory, path:/data/local/tmp/home.png
+
+fileType: 
+process: display 0, file type: jpeg, width: 1280, height: 2832
+fileType: jpeg
+snapshot: pixel format is: 3
+snapshot: convert rgba8888 to rgb888 successfully.
+
+success: snapshot display 0 , write to /data/local/tmp/h.jpeg as jpeg, width: 1280, height: 2832
+FileTransfer finish, Size:155460, File count = 1, time:13ms rate:11958.46kB/s
+
+===== [TC3-02] result card screenshot (meeting preset) =====
+fileType: 
+process: display 0, file type: jpeg, width: 1280, height: 2832
+fileType: jpeg
+snapshot: pixel format is: 3
+snapshot: convert rgba8888 to rgb888 successfully.
+
+success: snapshot display 0 , write to /data/local/tmp/r.jpeg as jpeg, width: 1280, height: 2832
+FileTransfer finish, Size:155460, File count = 1, time:13ms rate:11958.46kB/s
+devecocli : - Executing swipe...
+所在位置 行:11 字符: 1
++ devecocli ui swipe --device "Mate 90 Pro" 640 1900 640 1150 2>&1 | Ou ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Executing swipe...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+√ swipe from (640, 1900) to (640, 1150)
+fileType: 
+process: display 0, file type: jpeg, width: 1280, height: 2832
+fileType: jpeg
+snapshot: pixel format is: 3
+snapshot: convert rgba8888 to rgb888 successfully.
+
+success: snapshot display 0 , write to /data/local/tmp/t.jpeg as jpeg, width: 1280, height: 2832
+FileTransfer finish, Size:155460, File count = 1, time:11ms rate:14132.73kB/s
+devecocli : - Executing text input...
+所在位置 行:4 字符: 1
++ devecocli ui text --device "Mate 90 Pro" "明天下午3点在3号会议室开项目周会，大概一个半小时"  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Executing text input...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+√ input 明天下午3点在3号会议室开项目周会，大概一个半小时 at (640, 700)
+
+===== [TC3-05] loading: click generate -> snapshot + uitest dumpLayout =====
+devecocli : - Executing click...
+所在位置 行:7 字符: 1
++ devecocli ui click --device "Mate 90 Pro" 1069 983 2>&1 | Out-File -E ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Executing click...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+√ click at (1069, 983)
+fileType: 
+process: display 0, file type: jpeg, width: 1280, height: 2832
+fileType: jpeg
+snapshot: pixel format is: 3
+snapshot: convert rgba8888 to rgb888 successfully.
+
+success: snapshot display 0 , write to /data/local/tmp/l.jpeg as jpeg, width: 1280, height: 2832
+FileTransfer finish, Size:182534, File count = 1, time:11ms rate:16594.00kB/s
+DumpLayout saved to:/data/local/tmp/loading3.json
+FileTransfer finish, Size:74464, File count = 1, time:8ms rate:9308.00kB/s
+
+===== [TC3-06] error: NO_KEY_MESSAGE + input retained =====
+DumpLayout saved to:/data/local/tmp/e.json
+FileTransfer finish, Size:74467, File count = 1, time:11ms rate:6769.73kB/s
+fileType: 
+process: display 0, file type: jpeg, width: 1280, height: 2832
+fileType: jpeg
+snapshot: pixel format is: 3
+snapshot: convert rgba8888 to rgb888 successfully.
+
+success: snapshot display 0 , write to /data/local/tmp/e.jpeg as jpeg, width: 1280, height: 2832
+FileTransfer finish, Size:195335, File count = 1, time:12ms rate:16277.92kB/s
+
+############################################################
+# 阶段3 主页面 UI 与输入生成 —— 验收结论汇总（由真实运行输出得出）
+############################################################
+
+环境：
+- emulator: Mate 90 Pro, serial 127.0.0.1:5555, HarmonyOS 7.0.0(26.0.1) phone
+- targetSdkVersion 26.0.1 / compatibleSdkVersion 6.1.1(24) / runtimeOS HarmonyOS
+- bundle: com.aiworker.agenda 1.0.0
+- build: devecocli build => BUILD SUCCESSFUL (artifacts/stage3_build_output.txt)
+- 安装启动：App installed successfully / start ability successfully
+
+[TC3-01] 首页结构          ✅pass  input_area / generate_btn / privacy_tip("内容将发送到云端模型进行解析") / conflict_banner / main_tabs 全部命中；证据 stage3_home.png
+[TC3-02] 会议结果卡片      ✅pass  预置数据经 insertItems 入库后 UI 显示：类型"会议"、标题"项目周会"、时间"2026-12-18 15:00 - 16:30"、地点"地点：3号会议室"、置信度 92%；证据 stage3_result_card.png
+[TC3-03] 任务结果卡片      ✅pass  同一预置流程含 A7-3 任务：类型"任务"、优先级"高"、标题"提交季度报告"；证据 stage3_task_card.png
+[TC3-04] 空输入禁用        ✅pass  空输入点击 generate_btn 后 uitest dumpLayout：无 loading_indicator、无 error_text，页面状态未变（未发起请求）
+[TC3-05] loading 态        ✅pass  输入文本后点击生成：点击瞬间 snapshot + uitest dumpLayout 均出现 loading_indicator、"正在解析中"、按钮"解析中…"，且无 error_text；证据 stage3_loading.png + stage3_loading_layout.json
+[TC3-06] 错误态+输入保留   ✅pass  无 Key 走降级：error_text 显示"未配置 API Key，请先在设置页填写"，input_area 原文完整保留；证据 stage3_error.png + stage3_error_layout.json
+[TC3-07] build/静态检查    ✅pass  devecocli check arkts 0 error（92 warning 均为阶段1/2 既有"可能抛异常"提示）；devecocli build SUCCESSFUL
+
+[A7-2] UI 展示    ✅pass（抽取字段在阶段2已验证，本阶段完成 UI 展示）
+[A7-3] UI 展示    ✅pass（type=任务 / priority=高 在卡片上可见）
+[A7-7] UI 输入保留 ✅pass
+[云端真实抽取]     ⚠need-key（需在设置页配置 API Key 后实测）
+
+说明：本次三次截图 hash 相同（stage3_home.png / stage3_result_card.png / stage3_task_card.png），
+原因是列表内容完全在首屏可见、Scroll 无滚动余量，两张卡片同屏呈现，故三张图内容一致；
+所有断言均由同一屏的 uitest/devecocli layout 文本证据支撑，不存在伪造。

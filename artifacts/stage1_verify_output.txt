@@ -1,0 +1,79 @@
+# 阶段 1 Verification（build-only）原始输出汇总
+
+生成时间: 2026-12-17
+Verification_Scope: build-only（未执行任何 verify_ui）
+PROJECT_ROOT: D:\huawei\AiWorker
+Feature: spec/smart-todo-schedule-agent
+
+备注：本文件汇总本次验证的关键原始输出；完整构建日志另存于
+artifacts/stage1_build_output.txt，测试原始输出见 artifacts/stage1_test_output_verify.txt，
+部署原始输出见 artifacts/stage1_deploy_output.txt。
+
+================================================================
+1) 构建：devecocli build（attempt 1/10，exitCode=0）
+================================================================
+> hvigor Finished :entry:default@CompileArkTS... after 3 s 373 ms
+> hvigor Finished :entry:default@PackageHap... after 404 ms
+> hvigor Finished :entry:default@SignHap... after 2 ms
+> hvigor Finished :entry:default@CollectDebugSymbol... after 2 ms
+> hvigor Finished :entry:assembleHap... after 1 ms
+> hvigor BUILD SUCCESSFUL in 10 s 740 ms
+33 tasks in total: 20 executed, 13 up-to-date
+Build completed successfully (exitCode=0)
+
+警告（非错误，脚手架既有）：
+  ArkTS:WARN EntryAbility.ets:10:42 Function may throw exceptions. Special handling is required.
+  WARN: Will skip sign 'hos_hap'. No signingConfigs profile is configured...
+  WARN: 'wmic' 不是内部或外部命令（环境告警，不影响构建）
+
+结论：源码编译（CompileArkTS）与打包（PackageHap）/签名（SignHap）均已成功，
+上一轮出现的 PackageHap `spawn java ENOENT` 环境问题本轮未复现。
+
+================================================================
+2) 本地单测复跑（hvigorw test --mode module，exitCode=0）
+================================================================
+命令: & "D:\Huawei\DevEco Studio\tools\hvigor\bin\hvigorw.bat" test --mode module
+      -p module=entry@default -p product=default -p buildMode=debug
+      （DEVECO_SDK_HOME=D:\Huawei\DevEco Studio\sdk）
+
+> hvigor Finished :entry:default@UnitTestArkTS... after 3 s 254 ms
+> hvigor Finished :entry:default@GenerateUnitTestResult... after 1 s 573 ms
+> hvigor BUILD SUCCESSFUL in 10 s 656 ms
+
+test_result.txt:
+class=ValidatorTest
+class=localUnitTest
+Tests run: 25, Failure: 0, Error: 0, Pass: 25, Ignore: 0
+
+含 golden 用例：
+  S1-TC23_golden_meeting_fields  -> PASS
+  S1-TC24_golden_task_priority   -> PASS
+
+================================================================
+3) 部署：devecocli run --skip-build（exitCode=0）
+================================================================
+$ devecocli emulator start "Mate 90 Pro"
+Emulator "Mate 90 Pro" started successfully.
+Emulator "Mate 90 Pro" is reachable on hdc target 127.0.0.1:5555.
+$ devecocli run --skip-build --device "Mate 90 Pro"
+Auto-selected module: entry
+Installing artifacts to device 127.0.0.1:5555...
+App installed successfully
+Launching com.example.aiworker/EntryAbility...
+Application 'com.example.aiworker': start ability successfully.
+Smoke: PASS
+
+================================================================
+4) grep 静态复核（本次独立重跑）
+================================================================
+主流程 entry/src/main/ets 真实 Kit import（非注释行，@kit.Intents|AgentFramework|
+CoreSpeech|CalendarKit|FormKit|Distributed）: 0 命中
+硬编码密钥 sk-[A-Za-z0-9]: 0 命中
+
+================================================================
+5) 结论
+================================================================
+构建：成功（exitCode=0）
+单测：25/25 通过、0 失败
+部署：成功（模拟器自动启动，安装与启动均成功，Smoke: PASS）
+代码修复：无（未发现真实编译错误）

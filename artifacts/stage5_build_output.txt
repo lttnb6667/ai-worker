@@ -1,0 +1,14 @@
+﻿
+[ohpm install] Running...
+ohpm WARN: EDELETE delete file D:\huawei\AiWorker\oh_modules\.ohpm\lock.json5 failed. Error: [safe-delete][SAFE_DELETE_BULK_CONFIRM_REQUIRED] {"count":50,"threshold":50,"scope":"turn","targets":["D:\\huawei\\AiWorker\\oh_modules\\.ohpm\\lock.json5"],"targetCount":1}
+ohpm ERROR: Run install command failed 
+Error: 00640001 System Error
+Error Message: An unexpected error occurred in the system.
+╰→ Caused by:
+  Original Error: [safe-delete][SAFE_DELETE_BULK_CONFIRM_REQUIRED] {"count":50,"threshold":50,"scope":"turn","targets":["D:\\huawei\\AiWorker\\oh_modules\\.ohpm\\lock.json5"],"targetCount":1}
+Ensure the project source is trustworthy before proceeding.
+ohpm install failed
+Command failed with exit code 1: "D:\huawei\DevEco Studio\tools\node\node.exe" "D:\huawei\DevEco Studio\tools\ohpm\bin\pm-cli.js" install --all
+ohpm install failed
+
+BUILD FAILED (exitCode=1)

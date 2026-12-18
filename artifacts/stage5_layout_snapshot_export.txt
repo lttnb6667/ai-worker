@@ -1,0 +1,36 @@
+﻿[0,0,1280,2832]
+  Column#settings_page [0,137,1280,2734]
+    Text#settings_back [56,185,197,284] "返回" clickable
+    Text#settings_title [197,194,337,276] "设置"
+    Scroll [0,312,1280,2734] scrollable
+      Text [0,0,0,0] "主 Provider（智谱 GLM）"
+      TextInput#provider_backup_name [56,312,1224,412] clickable longClickable scrollable
+      Text [56,447,1224,496] "模型"
+      TextInput#provider_backup_model [56,510,1224,650] clickable longClickable scrollable
+      Text [56,685,1224,734] "API Key"
+      TextInput#provider_backup_key [56,748,1224,888] clickable longClickable scrollable
+        Stack [1119,783,1224,853] clickable
+      Text [56,923,1224,972] "Endpoint"
+      TextInput#provider_backup_endpoint [56,986,1224,1126] clickable longClickable scrollable
+      Button#save_settings_btn [915,1161,1224,1301] "保存设置" clickable
+      Text#json_section_title [56,1442,1224,1508] "导出 / 导入数据（JSON）"
+      Text [56,1522,1224,1612] "可读可编辑，适合人手动搬运、跨设备/跨机器；导入按 Schema 校验，可合并或覆盖"
+      Button#json_export_btn [56,1654,389,1787] "导出 JSON" clickable
+      Button#json_import_merge_btn [417,1654,803,1787] "导入（合并）" clickable
+      Button#json_import_replace_btn [831,1654,1217,1787] "导入（覆盖）" clickable
+      Text#json_status_text [56,1815,1224,1950] "已导出 9 条，2478 字节\n/data/storage/el2/base/haps/entry/files/schedule-export-2026-12-17.json"
+      Text#snapshot_section_title [56,2091,1224,2157] "整库备份 / 恢复（快照）"
+      Text [56,2171,1224,2216] "原样完整恢复，适合同版本灾备；恢复会覆盖当前数据，需二次确认"
+      Button#snapshot_export_btn [56,2258,351,2391] "备份快照" clickable
+      Button#snapshot_restore_btn [379,2258,674,2391] "恢复快照" clickable
+      Text#snapshot_status_text [56,2419,1224,2554] "快照已生成：9 条，2476 字节\n/data/storage/el2/base/haps/entry/files/agenda-snapshot-2026-12-17.aidb"
+      Text [56,2667,1086,2720] "演示模式（使用应用沙箱文件）"
+      Text [56,2727,1086,2734] "开启后不弹系统文件选择器，导出/导入都在应用沙箱内完成，便于模拟器演示"
+      Toggle#mock_toggle [1092,2703,1218,2734] clickable checkable
+devecocli : - Dumping layout…
+所在位置 行:1 字符: 246
++ ... ect -Last 1; Start-Sleep -Seconds 3; devecocli ui layout 2>&1 | Out-F ...
++                                          ~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Dumping layout…:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

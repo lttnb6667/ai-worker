@@ -1,0 +1,39 @@
+﻿[0,0,1280,2832]
+  Column#settings_page [0,137,1280,2734]
+    Text#settings_back [56,185,197,284] "返回" clickable
+    Text#settings_title [197,194,337,276] "设置"
+    Scroll [0,312,1280,2734] scrollable
+      Text [0,0,0,0] "主 Provider（自定义）"
+      TextInput#provider_primary_key [56,312,1224,347] clickable longClickable scrollable
+      Text [56,382,1224,431] "Endpoint"
+      TextInput#provider_primary_endpoint [56,445,1224,585] "https://my.host/v1/chat/completions" clickable longClickable scrollable
+      Text#provider_primary_hint [56,620,1224,661] "自定义：任意 OpenAI 兼容端点；模型名按服务商文档填写。"
+      Text [56,717,1086,770] "启用备用 Provider"
+      Text [56,777,1086,818] "默认开启；关闭后主 Provider 失败不再切备用"
+      Toggle#backup_enabled_toggle [1092,733,1218,803] clickable checkable
+      Text [56,853,1224,906] "备用 Provider（通义千问）"
+      Button#provider_backup_kind_glm [56,934,332,1039] "智谱 GLM" clickable
+      Button#provider_backup_kind_qwen [353,934,630,1039] "通义千问" clickable
+      Button#provider_backup_kind_deepseek [651,934,927,1039] "DeepSeek" clickable
+      Button#provider_backup_kind_custom [948,934,1224,1039] "自定义" clickable
+      Text [56,1067,1224,1116] "名称"
+      TextInput#provider_backup_name [56,1130,1224,1270] "qwen" clickable longClickable scrollable
+      Text [56,1305,1224,1354] "模型（预置下拉，可手填自定义）"
+      Select#provider_backup_model_select [56,1368,1224,1508] "qwen-flash" clickable
+      Text [56,1543,1224,1592] "模型名（自定义…时手填）"
+      TextInput#provider_backup_model [56,1606,1224,1746] "qwen-flash" clickable longClickable scrollable
+      Text [56,1781,1224,1830] "API Key"
+      TextInput#provider_backup_key [56,1844,1224,1984] clickable longClickable scrollable
+        Stack [1119,1879,1224,1949] clickable
+      Text [56,2019,1224,2068] "Endpoint"
+      TextInput#provider_backup_endpoint [56,2082,1224,2222] "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions" clickable longClickable scrollable
+      Text#provider_backup_hint [56,2257,1224,2339] "通义千问：DashScope 兼容模式，按量计费，新用户有免费额度；模型名以官方控制台为准。"
+      Button#save_settings_btn [915,2374,1224,2514] "保存设置" clickable
+      Text#json_section_title [56,2655,1224,2721] "导出 / 导入数据（JSON）"
+devecocli : - Dumping layout…
+所在位置 行:1 字符: 243
++ ... Null; Start-Sleep -Milliseconds 500; devecocli ui layout 2>&1 | Out-F ...
++                                          ~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Dumping layout…:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

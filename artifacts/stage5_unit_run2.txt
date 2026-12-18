@@ -1,0 +1,349 @@
+﻿> hvigor [32mUP-TO-DATE :entry:default@PreBuild...  [39m
+> hvigor [32mFinished :entry:default@CreateModuleInfo... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@CreateBuildProfile...  [39m
+> hvigor [32mFinished :entry:default@PreCheckSyscap... after 1 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@GenerateUnitTestTemplate...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@GeneratePkgContextInfo...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@MergeProfile...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@ProcessRouterMap...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@ProcessShareConfig...  [39m
+> hvigor [32mFinished :entry:default@ProcessStartupConfig... after 3 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@ProcessProfile...  [39m
+> hvigor [32mUP-TO-DATE :entry:default@GenerateLoaderJson...  [39m
+> hvigor [32mFinished :entry:default@UnitTestProcessProfile... after 5 ms [39m
+> hvigor [32mUP-TO-DATE :entry:default@ProcessResource...  [39m
+> hvigor [32mFinished :entry:default@CompileResource... after 338 ms [39m
+> hvigor [32mFinished :entry:default@ReplaceUnitTestIndexFile... after 5 ms [39m
+> hvigor [32mFinished :entry:default@BuildUnitTestHook... after 1 ms [39m
+hvigorw.bat : > hvigor [33mWARN: [33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Co
+nfig.ets:58:29
+所在位置 行:1 字符: 216
++ ... tudio\sdk'; & "D:\Huawei\DevEco Studio\tools\hvigor\bin\hvigorw.bat"  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (> hvigor [33mW...onfig.ets:58:29:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Config.ets:66:29
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Config.ets:70:19
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Config.ets:71:20
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Config.ets:72:21
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Config.ets:73:23
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Config.ets:76:19
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Config.ets:77:20
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Config.ets:78:21
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Config.ets:79:23
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Config.ets:81:30
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Config.ets:106:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Config.ets:107:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Config.ets:108:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Config.ets:109:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Config.ets:110:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Config.ets:111:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Config.ets:112:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Config.ets:113:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Config.ets:114:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Config.ets:115:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Config.ets:116:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:69:35
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:70:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:72:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:81:22
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:84:24
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:85:15
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:86:15
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:86:43
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:92:8
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:95:13
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:119:20
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:120:22
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:121:23
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:122:23
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:123:21
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:124:21
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:125:22
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:126:22
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:127:22
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:128:25
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:129:24
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:132:12
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:133:14
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:134:15
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:135:19
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:135:54
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:136:17
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:136:50
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:137:18
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:137:51
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:138:18
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:139:20
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:140:14
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:141:19
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:142:37
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:142:73
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:153:27
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:163:22
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:166:15
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:170:8
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:183:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:198:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:205:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:322:13
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:342:13
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:359:22
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:362:15
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:364:16
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:364:27
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:365:18
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:365:31
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:366:19
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:366:32
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:367:23
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:367:39
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:367:81
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:367:94
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:368:21
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:368:37
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:368:77
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:368:90
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:369:22
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:369:38
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:369:78
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:369:91
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:370:22
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:370:35
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:371:24
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:371:37
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:372:18
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:372:29
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:373:23
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:373:36
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:374:24
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:375:14
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:375:30
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:376:23
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:376:36
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:381:8
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:392:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/Database.ets:423:7
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/common/HttpNodeClient.ets:23:33
+> hvigor [32mFinished :entry:default@UnitTestArkTS... after 661 ms [39m
+> hvigor [32mWindows_NT[39m
+> hvigor [32mWindows_NT[39m
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/huawei/AiWorker/entry/src/main/ets/entryability/EntryAbility.ets:13:42
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[39m
+> hvigor [32mFinished write html report[39m
+> hvigor [32mFinished :entry:default@GenerateUnitTestResult... after 1 s 176 ms [39m
+> hvigor [32mFinished :entry:test... after 1 ms [39m
+> hvigor [32mBUILD SUCCESSFUL in 2 s 359 ms [39m
+
+20 tasks in total: 10 executed, 10 up-to-date

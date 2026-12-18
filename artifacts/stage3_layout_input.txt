@@ -1,0 +1,22 @@
+﻿[
+  {
+    "id": "input_area",
+    "type": "TextArea",
+    "bounds": [
+      56,
+      546,
+      1224,
+      882
+    ],
+    "clickable": true,
+    "longClickable": true,
+    "children": []
+  }
+]
+devecocli : - Dumping layout…
+所在位置 行:1 字符: 164
++ ... ing]::UTF8; devecocli ui layout --device "Mate 90 Pro" --id input_are ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Dumping layout…:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

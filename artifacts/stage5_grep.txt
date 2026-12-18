@@ -1,0 +1,47 @@
+﻿===== [1] 源码硬编码密钥扫描（sk- / apiKey= 字面量）=====
+0 命中（未发现硬编码密钥）
+
+===== [2] 真实端侧 Kit import（主流程）=====
+0 命中（主流程无真实 Kit import）
+
+===== [3] Agentic 能力层 6 项 =====
+
+entry\src\main\ets\common\AgenticCapabilities.ets:47:  'intentDispatch' | 'xiaoYiAgent' | 'calendarWrite' | 'serviceCar
+d' | 'voiceInput' | 'distributed';
+entry\src\main\ets\common\AgenticCapabilities.ets:61:  degrade(input: string): CapabilityResult;
+entry\src\main\ets\common\AgenticCapabilities.ets:64:class BaseCapability implements AgenticCapability {
+entry\src\main\ets\common\AgenticCapabilities.ets:86:  degrade(input: string): CapabilityResult {
+entry\src\main\ets\common\AgenticCapabilities.ets:91:class IntentDispatchCapability extends BaseCapability {
+entry\src\main\ets\common\AgenticCapabilities.ets:93:    super('intentDispatch', 'Intents Kit');
+entry\src\main\ets\common\AgenticCapabilities.ets:96:  degrade(input: string): CapabilityResult {
+entry\src\main\ets\common\AgenticCapabilities.ets:101:class XiaoYiAgentCapability extends BaseCapability {
+entry\src\main\ets\common\AgenticCapabilities.ets:103:    super('xiaoYiAgent', 'AgentFramework / 小艺 Agent');
+entry\src\main\ets\common\AgenticCapabilities.ets:106:  degrade(input: string): CapabilityResult {
+entry\src\main\ets\common\AgenticCapabilities.ets:111:class CalendarWriteCapability extends BaseCapability {
+entry\src\main\ets\common\AgenticCapabilities.ets:113:    super('calendarWrite', 'CalendarKit');
+entry\src\main\ets\common\AgenticCapabilities.ets:116:  degrade(input: string): CapabilityResult {
+entry\src\main\ets\common\AgenticCapabilities.ets:121:class ServiceCardCapability extends BaseCapability {
+entry\src\main\ets\common\AgenticCapabilities.ets:123:    super('serviceCard', 'FormKit');
+entry\src\main\ets\common\AgenticCapabilities.ets:126:  degrade(input: string): CapabilityResult {
+entry\src\main\ets\common\AgenticCapabilities.ets:131:class VoiceInputCapability extends BaseCapability {
+entry\src\main\ets\common\AgenticCapabilities.ets:133:    super('voiceInput', 'CoreSpeechKit');
+entry\src\main\ets\common\AgenticCapabilities.ets:136:  degrade(input: string): CapabilityResult {
+entry\src\main\ets\common\AgenticCapabilities.ets:141:class DistributedCapability extends BaseCapability {
+entry\src\main\ets\common\AgenticCapabilities.ets:143:    super('distributed', 'Distributed Kit');
+entry\src\main\ets\common\AgenticCapabilities.ets:146:  degrade(input: string): CapabilityResult {
+entry\src\main\ets\common\AgenticCapabilities.ets:176:    return cap.degrade(input);
+
+
+
+===== [4] 两条迁移通道底层函数 =====
+
+entry\src\main\ets\common\Database.ets:256:export async function exportItemsJson(): Promise<string> {
+entry\src\main\ets\common\Database.ets:311:export async function importItemsJson(json: string, strategy: 'merge' | 'rep
+lace'): Promise<ImportResult> {
+entry\src\main\ets\common\Database.ets:355:export async function dumpDatabase(): Promise<Uint8Array> {
+entry\src\main\ets\common\Database.ets:386:export async function restoreDatabase(data: Uint8Array): Promise<void> {
+
+
+
+===== [5] API Key 零日志（Config/LlmService 日志行不含 apiKey/Authorization）=====
+0 命中（日志不含 apiKey/Authorization）

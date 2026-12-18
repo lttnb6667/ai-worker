@@ -1,0 +1,33 @@
+﻿# Stage 1 grep 静态证据（stage1_grep.txt）
+生成时间: 2026-12-17 12:28:49
+
+## ① 主流程真实 Kit import 命中（entry/src/main/ets/）
+模式: @kit.Intents|@kit.AgentFramework|@kit.CoreSpeech|@kit.CalendarKit|@kit.FormKit|@kit.Distributed
+
+entry\src\main\ets\common\AgenticCapabilities.ets:8: *    - 对应 Kit：Intents Kit（@kit.Intents）
+entry\src\main\ets\common\AgenticCapabilities.ets:10: *    - 开启步骤：引入 @kit.Intents 依赖 → 在 module.json5 配置 intent 能力 → 打开本能力开关 intentDispatch。
+entry\src\main\ets\common\AgenticCapabilities.ets:14: *    - 对应 Kit：AgentFramework / 小艺 Agent 能力（@kit.AgentFramework）
+entry\src\main\ets\common\AgenticCapabilities.ets:20: *    - 对应 Kit：CalendarKit（@kit.CalendarKit）
+entry\src\main\ets\common\AgenticCapabilities.ets:26: *    - 对应 Kit：FormKit（@kit.FormKit）
+entry\src\main\ets\common\AgenticCapabilities.ets:32: *    - 对应 Kit：CoreSpeechKit（@kit.CoreSpeech）
+entry\src\main\ets\common\AgenticCapabilities.ets:38: *    - 对应 Kit：Distributed 能力（@kit.Distributed* / 分布式数据）
+
+## ② 硬编码密钥 sk- 命中（全工程 entry/src，排除 oh_modules/build/.test）
+模式: sk-[A-Za-z0-9]
+
+(0 命中，期望)
+
+## ③ AgenticCapabilities.ets 6 能力三件套存在性
+CapabilityId 'intentDispatch' 出现次数: 2
+CapabilityId 'xiaoYiAgent' 出现次数: 2
+CapabilityId 'calendarWrite' 出现次数: 2
+CapabilityId 'serviceCard' 出现次数: 2
+CapabilityId 'voiceInput' 出现次数: 2
+CapabilityId 'distributed' 出现次数: 2
+方法 isEnabled 定义/调用次数: 3
+方法 enable 定义/调用次数: 2
+方法 disable 定义/调用次数: 2
+方法 degrade 定义/调用次数: 9
+方法 tryInvoke 定义/调用次数: 1
+方法 listCapabilities 定义/调用次数: 1
+方法 getCapability 定义/调用次数: 2

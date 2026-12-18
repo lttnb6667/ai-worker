@@ -1,0 +1,19 @@
+/node_modules
+/oh_modules
+/local.properties
+/.idea
+**/build
+/.hvigor
+.cxx
+/.clangd
+/.clang-format
+/.clang-tidy
+**/.test
+/.appanalyzer
+
+# 内部流程产物（不进版本库）
+/.cache
+.prompt_stage*.md
+.run_stage*.log
+artifacts/*.miora
+artifacts/.devecocli-screenshot-*

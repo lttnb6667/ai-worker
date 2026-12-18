@@ -1,0 +1,48 @@
+﻿[0,0,1280,2832]
+  WindowScene#session11 [0,137,1280,2832]
+    EffectComponent#SCBDesktop_Image_container [0,137,1280,2832]
+      Flex#SCBDesktop_Flex_Desktop [0,137,1280,2832] clickable longClickable
+        Column#SCBDesktop_Column_PageDesktopLayout [0,137,1280,2454]
+          __Common__ [0,137,1280,2454] longClickable
+            Stack#GridSwiper_stack_snap [0,137,1280,2454]
+              Swiper#GridSwiper_Stack_Swiper [0,137,1280,2454] scrollable
+                Grid#SwiperPage_Grid_WorkSpace_1 [30,242,1250,2258]
+                  GridItem#SwiperPage_GridItem_[com.ohos.contacts___218103811___0,1] [30,242,335,578] longClickable
+                    RelativeContainer#Container_AppIcon_Image_com.ohos.contactscom.ohos.contacts.EntryAbilityentry0_undefined_0 [30,242,335,578] clickable
+                      Image#AppIcon_Image_com.ohos.contactscom.ohos.contacts.EntryAbilityentry0_undefined_0 [88,272,277,461] clickable longClickable
+                      Text#25929107-3ee8-48b5-953c-e318675c8d62 [105,473,260,523] "联系人"
+                  GridItem#SwiperPage_GridItem_[com.example.quicknotes___16777219___0,1] [335,242,640,578] longClickable
+                    RelativeContainer#Container_AppIcon_Image_com.example.quicknotesEntryAbilityentry0_undefined_0 [335,242,640,578] clickable
+                      Image#AppIcon_Image_com.example.quicknotesEntryAbilityentry0_undefined_0 [393,272,582,461] clickable longClickable
+                      Text#e0ddcf82-2ed5-45a3-a29b-3cbbea88bccd [428,473,548,523] "label"
+                  GridItem#SwiperPage_GridItem_[com.example.aiworker___16777219___0,1] [640,242,945,578] longClickable
+                    RelativeContainer#Container_AppIcon_Image_com.example.aiworkerEntryAbilityentry0_undefined_0 [640,242,945,578] clickable
+                      Image#AppIcon_Image_com.example.aiworkerEntryAbilityentry0_undefined_0 [698,272,887,461] clickable longClickable
+                      Text#dd016214-301a-47a5-8404-72e2668a7778 [733,473,853,523] "label"
+                  GridItem#SwiperPage_GridItem_[com.aiworker.agenda___16777219___0,1] [945,242,1250,578] longClickable
+                    RelativeContainer#Container_AppIcon_Image_com.aiworker.agendaEntryAbilityentry0_undefined_0 [945,242,1250,578] clickable
+                      Image#AppIcon_Image_com.aiworker.agendaEntryAbilityentry0_undefined_0 [1003,272,1192,461] clickable longClickable
+                      Text#0ff319d1-77aa-4fce-95b7-db3b1b85d9c3 [1038,473,1158,523] "label"
+              Stack#SwiperIndicator_indicator [581,2349,700,2377]
+                Image#SwiperIndicator_ic_negative_screen_indicator [581,2349,602,2377]
+        Column#SCBDesktop_Column_smartDock [0,2454,1280,2832] longClickable
+          RelativeContainer#DockGroup [0,2454,1280,2832]
+            Stack#NormalDock [0,2454,1280,2727]
+              Row#normalDock [0,2454,1280,2727]
+                Stack#ResidentLayout [0,2454,1280,2727]
+                  Column#SmartDock_V_ResidentLayout_Rect_placeholder [546,2496,735,2685]
+                  ListItem#ResidentLayout_AppItem_com.ohos.contactscom.ohos.contacts.MainAbility_Wrap [393,2496,582,2685]
+                    ListItem#ResidentLayout_AppItem_com.ohos.contactscom.ohos.contacts.MainAbility [393,2496,582,2685]
+                      RelativeContainer#Container_AppIcon_Image_com.ohos.contactscom.ohos.contacts.MainAbilityentry0_undefined_1 [393,2496,582,2685] clickable
+                        Image#AppIcon_Image_com.ohos.contactscom.ohos.contacts.MainAbilityentry0_undefined_1 [393,2496,582,2685] clickable longClickable
+                  ListItem#ResidentLayout_AppItem_com.huawei.hmos.browser_Wrap [698,2496,887,2685]
+                    ListItem#ResidentLayout_AppItem_com.huawei.hmos.browser [698,2496,887,2685]
+                      RelativeContainer#Container_AppIcon_Image_com.huawei.hmos.browserMainAbilityentry0_undefined_1 [698,2496,887,2685] clickable
+                        Image#AppIcon_Image_com.huawei.hmos.browserMainAbilityentry0_undefined_1 [698,2496,887,2685] clickable longClickable
+devecocli : - Dumping layout…
+所在位置 行:1 字符: 549
++ ...  | Out-Null; Start-Sleep -Seconds 1; devecocli ui layout 2>&1 | Out-F ...
++                                          ~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Dumping layout…:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

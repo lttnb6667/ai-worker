@@ -1,0 +1,28 @@
+﻿===== 旧库无损迁移实测（模拟阶段3旧表 10 列 → 启动 app 自动 ALTER） =====
+force stop process successfully.
+--- 步骤1：DROP COLUMN update_time 模拟旧表（期望 10 列，8 行） ---
+0|id|INTEGER|0||1
+1|type|TEXT|1||0
+2|title|TEXT|1||0
+3|start_time|TEXT|0||0
+4|end_time|TEXT|0||0
+5|location|TEXT|0||0
+6|priority|TEXT|1|'中'|0
+7|confidence|REAL|1|0|0
+8|done|INTEGER|1|0|0
+9|created_at|TEXT|1||0
+8
+--- 步骤2：重启 app 触发 initDb 幂等迁移 ---
+--- 步骤3：迁移后检查（期望 11 列且 update_time 存在，数据仍为 8 行） ---
+0|id|INTEGER|0||1
+1|type|TEXT|1||0
+2|title|TEXT|1||0
+3|start_time|TEXT|0||0
+4|end_time|TEXT|0||0
+5|location|TEXT|0||0
+6|priority|TEXT|1|'中'|0
+7|confidence|REAL|1|0|0
+8|done|INTEGER|1|0|0
+9|created_at|TEXT|1||0
+10|update_time|TEXT|0||0
+8

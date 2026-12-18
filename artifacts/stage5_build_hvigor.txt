@@ -1,0 +1,434 @@
+﻿> hvigor [32mFinished :entry:clean... after 3 ms [39m
+> hvigor [32mFinished :entry:default@PreBuild... after 101 ms [39m
+> hvigor [32mFinished :entry:default@CreateModuleInfo... after 1 ms [39m
+> hvigor [32mFinished :entry:default@GenerateMetadata... after 16 ms [39m
+> hvigor [32mFinished :entry:default@ConfigureCmake... after 1 ms [39m
+> hvigor [32mFinished :entry:default@MergeProfile... after 29 ms [39m
+> hvigor [32mFinished :entry:default@CreateBuildProfile... after 9 ms [39m
+> hvigor [32mFinished :entry:default@PreCheckSyscap... after 1 ms [39m
+> hvigor [32mFinished :entry:default@GeneratePkgContextInfo... after 7 ms [39m
+> hvigor [32mFinished :entry:default@GeneratePkgSdkInfo... after 3 ms [39m
+> hvigor [32mFinished :entry:default@ProcessIntegratedHsp... after 1 ms [39m
+> hvigor [32mFinished :entry:default@BuildNativeWithCmake... after 1 ms [39m
+> hvigor [32mFinished :entry:default@MakePackInfo... after 8 ms [39m
+> hvigor [32mFinished :entry:default@SyscapTransform... after 1 ms [39m
+> hvigor [32mFinished :entry:default@ProcessProfile... after 135 ms [39m
+> hvigor [32mFinished :entry:default@ProcessRouterMap... after 10 ms [39m
+> hvigor [32mFinished :entry:default@ProcessShareConfig... after 8 ms [39m
+> hvigor [32mFinished :entry:default@ProcessStartupConfig... after 2 ms [39m
+> hvigor [32mFinished :entry:default@BuildNativeWithNinja... after 5 ms [39m
+> hvigor [32mFinished :entry:default@ProcessResource... after 7 ms [39m
+> hvigor [32mFinished :entry:default@GenerateLoaderJson... after 12 ms [39m
+> hvigor [32mFinished :entry:default@ProcessLibs... after 7 ms [39m
+> hvigor [32mFinished :entry:default@CompileResource... after 314 ms [39m
+> hvigor [32mFinished :entry:default@DoNativeStrip... after 6 ms [39m
+> hvigor [32mFinished :entry:default@BuildJS... after 4 ms [39m
+> hvigor [32mFinished :entry:default@CacheNativeLibs... after 12 ms [39m
+hvigorw.bat : > hvigor [33mWARN: [33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Con
+fig.ets:58:29
+所在位置 行:1 字符: 304
++ ... $env:Path"; & "D:\Huawei\DevEco Studio\tools\hvigor\bin\hvigorw.bat"  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (> hvigor [33mW...onfig.ets:58:29:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Config.ets:66:29
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Config.ets:70:19
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Config.ets:71:20
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Config.ets:72:21
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Config.ets:73:23
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Config.ets:76:19
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Config.ets:77:20
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Config.ets:78:21
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Config.ets:79:23
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Config.ets:81:30
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Config.ets:106:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Config.ets:107:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Config.ets:108:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Config.ets:109:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Config.ets:110:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Config.ets:111:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Config.ets:112:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Config.ets:113:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Config.ets:114:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Config.ets:115:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Config.ets:116:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:69:35
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:70:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:72:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:81:22
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:84:24
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:85:15
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:86:15
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:86:43
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:92:8
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:95:13
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:119:20
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:120:22
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:121:23
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:122:23
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:123:21
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:124:21
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:125:22
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:126:22
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:127:22
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:128:25
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:129:24
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:132:12
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:133:14
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:134:15
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:135:19
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:135:54
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:136:17
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:136:50
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:137:18
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:137:51
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:138:18
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:139:20
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:140:14
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:141:19
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:142:37
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:142:73
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:153:27
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:163:22
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:166:15
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:170:8
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:183:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:198:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:205:11
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:322:13
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:342:13
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:359:22
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:362:15
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:364:16
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:364:27
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:365:18
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:365:31
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:366:19
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:366:32
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:367:23
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:367:39
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:367:81
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:367:94
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:368:21
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:368:37
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:368:77
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:368:90
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:369:22
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:369:38
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:369:78
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:369:91
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:370:22
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:370:35
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:371:24
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:371:37
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:372:18
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:372:29
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:373:23
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:373:36
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:374:24
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:375:14
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:375:30
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:376:23
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:376:36
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:381:8
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:392:5
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/Database.ets:423:7
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/HttpNodeClient.ets:23:33
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/entryability/EntryAbility.ets:13:42
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/pages/Index.ets:202:43
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/pages/Index.ets:448:18
+ 'pushUrl' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/FilePickerHelper.ets:42:19
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/FilePickerHelper.ets:43:6
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/FilePickerHelper.ets:91:19
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/FilePickerHelper.ets:93:32
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/FilePickerHelper.ets:96:8
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/FilePickerHelper.ets:101:19
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/FilePickerHelper.ets:103:21
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/FilePickerHelper.ets:105:21
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/FilePickerHelper.ets:111:8
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/FilePickerHelper.ets:116:19
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/FilePickerHelper.ets:118:32
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/FilePickerHelper.ets:121:8
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/FilePickerHelper.ets:126:19
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/FilePickerHelper.ets:128:21
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/FilePickerHelper.ets:130:21
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/common/FilePickerHelper.ets:136:8
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/pages/SettingsPage.ets:59:43
+ Function may throw exceptions. Special handling is required.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/pages/SettingsPage.ets:107:14
+ 'back' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/pages/SettingsPage.ets:118:12
+ 'getContext' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/pages/SettingsPage.ets:213:5
+ 'AlertDialog' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/pages/SettingsPage.ets:213:17
+ 'show' has been deprecated.
+[39m[39m
+[33mWARN: [33m[33mArkTS:WARN File: D:/AiWorkerBuild7/entry/src/main/ets/pages/SettingsPage.ets:275:20
+ 'back' has been deprecated.
+[39m[39m
+[39m
+> hvigor [32mFinished :entry:default@CompileArkTS... after 4 s 524 ms [39m
+> hvigor [32mFinished :entry:default@GeneratePkgModuleJson... after 8 ms [39m
+> hvigor [32mFinished :entry:default@ProcessCompiledResources... after 1 ms [39m
+> hvigor [32mFinished :entry:default@PackageHap... after 371 ms [39m
+> hvigor [32mFinished :entry:default@PackingCheck... after 7 ms [39m
+> hvigor [33mWARN: Will skip sign 'hos_hap'. No signingConfigs profile is configured in current project.
+             If needed, configure the signingConfigs in D:\AiWorkerBuild7\build-profile.json5.[39m
+> hvigor [32mFinished :entry:default@SignHap... after 2 ms [39m
+> hvigor [32mFinished :entry:default@CollectDebugSymbol... after 1 ms [39m
+> hvigor [32mFinished :entry:assembleHap... after 1 ms [39m
+> hvigor [32mBUILD SUCCESSFUL in 11 s 23 ms [39m
+
+34 tasks in total: 34 executed, 0 up-to-date

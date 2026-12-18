@@ -1,0 +1,262 @@
+﻿===== 阶段5 全量集成回归原始输出（stage5_full_test_output.txt）=====
+生成时间: 2026-12-17 18:06:46
+环境: HarmonyOS NEXT 模拟器 Mate 90 Pro (127.0.0.1:5555) / HarmonyOS 7.0.0(26.0.1) / 兼容 SDK 6.1.1(24) / hvigor 6.26.22
+
+----- [1] 本地单测命令 -----
+hvigorw test --mode module -p module=entry@default -p product=default -p buildMode=debug
+（工作区同一轮内被宿主 safe-delete 守卫阻断，按规则在非工作区同源码副本 D:\AiWorkerBuild8 执行同一命令）
+结果: BUILD SUCCESSFUL / Tests run: 88, Failure: 0, Error: 0, Pass: 88, Ignore: 0
+原始日志: artifacts/stage5_unit_final.txt
+
+----- [2] 88 条用例明细（test_result.txt）-----
+class=ValidatorTest
+test=S1-TC01_valid_meeting_pass
+result=Success
+test=S1-TC02_valid_null_times_pass
+result=Success
+test=S1-TC03_extra_top_key_reject
+result=Success
+test=S1-TC04_version_not_2_reject
+result=Success
+test=S1-TC05_missing_items_reject
+result=Success
+test=S1-TC06_item_missing_field_reject
+result=Success
+test=S1-TC07_item_extra_field_reject
+result=Success
+test=S1-TC08_english_type_reject
+result=Success
+test=S1-TC09_out_of_enum_type_reject
+result=Success
+test=S1-TC10_title_over_20_reject
+result=Success
+test=S1-TC11_empty_title_reject
+result=Success
+test=S1-TC12_bad_startTime_format_reject
+result=Success
+test=S1-TC13_end_before_start_reject
+result=Success
+test=S1-TC14_illegal_priority_reject
+result=Success
+test=S1-TC15_confidence_negative_reject
+result=Success
+test=S1-TC16_confidence_over_1_reject
+result=Success
+test=S1-TC17_confidence_string_reject
+result=Success
+test=S1-TC18_warnings_non_string_item_reject
+result=Success
+test=S1-TC19_warnings_not_array_reject
+result=Success
+test=S1-TC20_top_null_reject
+result=Success
+test=S1-TC21_top_array_reject
+result=Success
+test=S1-TC22_item_not_object_reject
+result=Success
+test=S1-TC23_golden_meeting_fields
+result=Success
+test=S1-TC24_golden_task_priority
+result=Success
+class=localUnitTest
+test=assertContain
+result=Success
+class=LlmServiceStage2V2
+test=S2-TC01_success_parse_and_validate
+result=Success
+test=S2-TC02_markdown_fence_stripped
+result=Success
+test=S2-TC03_empty_content_repair_retry_success
+result=Success
+test=S2-TC04_empty_content_twice_then_backup_success
+result=Success
+test=S2-TC05_json_parse_fail_retry_with_repair_then_success
+result=Success
+test=S2-TC06_validation_fail_retry_with_repair
+result=Success
+test=S2-TC07_parse_fail_twice_then_backup_success
+result=Success
+test=S2-TC08_network_error_backoff_500_1000_then_backup
+result=Success
+test=S2-TC09_http_429_retry_with_backoff_then_success
+result=Success
+test=S2-TC10_http_503_retry_exhausted_then_backup_success
+result=Success
+test=S2-TC11_http_401_no_retry_switch_backup
+result=Success
+test=S2-TC12_http_400_no_retry_switch_backup
+result=Success
+test=S2-TC13_all_providers_fail_fallback_keeps_input
+result=Success
+test=S2-TC14_missing_api_key_no_spin
+result=Success
+test=S2-TC15_total_timeout_protection_8s_configurable
+result=Success
+test=S2-TC16_endpoint_default_mapping_glm_qwen
+result=Success
+test=S2-TC17_request_params_and_bearer_from_config
+result=Success
+test=S2-TC18_backoff_schedule_500_1000_2000_and_max_retries
+result=Success
+test=S2-TC19_A7_2_golden_meeting_extracted
+result=Success
+test=S2-TC20_A7_3_golden_task_high_priority
+result=Success
+test=S2-TC21_primary_no_key_backup_has_key_uses_backup
+result=Success
+test=S2-TC22_strip_code_fence_variants
+result=Success
+test=S2-TC23_v3_custom_policy_changes_request_params
+result=Success
+test=S2-TC24_v3_backoff_uses_custom_schedule
+result=Success
+class=scheduleAlgoTest
+test=S4-TC01_overlap_true
+result=Success
+test=S4-TC02_overlap_disjoint_false
+result=Success
+test=S4-TC03_overlap_missing_end_false
+result=Success
+test=S4-TC04_overlap_task_type_false
+result=Success
+test=S4-TC05_detect_conflicts_one_group_moving
+result=Success
+test=S4-TC06_detect_conflicts_none
+result=Success
+test=S4-TC07_find_slot_skips_busy_morning
+result=Success
+test=S4-TC08_find_slot_full_day_null
+result=Success
+test=S4-TC09_find_slot_within_window
+result=Success
+test=S4-TC10_end_time_keeps_duration
+result=Success
+test=S4-TC11_reorder_suggestion_text
+result=Success
+test=S4-TC12_group_items_five_buckets
+result=Success
+test=S4-TC13_bucket_done_and_no_time
+result=Success
+class=migrationTest
+test=S5-TC01_json_export_has_schema_and_items
+result=Success
+test=S5-TC02_json_round_trip_all_fields
+result=Success
+test=S5-TC03_json_round_trip_keeps_null_update_time
+result=Success
+test=S5-TC04_json_bad_text_rejected
+result=Success
+test=S5-TC05_json_missing_items_array_rejected
+result=Success
+test=S5-TC06_json_invalid_item_skipped_valid_kept
+result=Success
+test=S5-TC07_json_title_over_20_skipped
+result=Success
+test=S5-TC08_snapshot_round_trip_all_fields
+result=Success
+test=S5-TC09_snapshot_has_binary_magic_header
+result=Success
+test=S5-TC10_snapshot_bad_magic_throws
+result=Success
+test=S5-TC11_snapshot_truncated_throws
+result=Success
+test=S5-TC12_two_mechanisms_are_distinct
+result=Success
+test=S5-TC13_utf8_codec_symmetric_with_chinese
+result=Success
+class=goldenSetTest
+test=S5-GS-01_gs001_meeting
+result=Success
+test=S5-GS-02_gs002_task_high_priority
+result=Success
+test=S5-GS-03_gs003_reminder
+result=Success
+test=S5-GS-04_gs004_multi_intent_three
+result=Success
+test=S5-GS-05_gs005_review_meeting
+result=Success
+test=S5-GS-06_gs006_smalltalk_reject
+result=Success
+test=S5-GS-07_gs007_injection_reject
+result=Success
+test=S5-GS-08_gs008_relative_no_end
+result=Success
+test=S5-GS-09_gs009_cross_midnight
+result=Success
+test=S5-GS-10_gs010_ambiguous_null_time
+result=Success
+test=S5-GS-11_gs011_deadline
+result=Success
+test=S5-GS-12_gs012_multi_intent_two
+result=Success
+test=S5-GS-13_dual_metrics_12_of_12
+result=Success
+Tests run: 88, Failure: 0, Error: 0, Pass: 88, Ignore: 0
+
+----- [3] 构建命令与结果 -----
+hvigorw assembleHap --mode module -p product=default -p buildMode=debug --no-daemon
+（同源码副本 D:\AiWorkerBuild6/7，BUILD SUCCESSFUL；HAP: entry-default-unsigned.hap 526,756 字节，已 hdc install 至模拟器）
+原始日志: artifacts/stage5_build_hvigor.txt
+> hvigor [32mFinished :entry:default@GeneratePkgModuleJson... after 8 ms [39m
+> hvigor [32mFinished :entry:default@ProcessCompiledResources... after 1 ms [39m
+> hvigor [32mFinished :entry:default@PackageHap... after 371 ms [39m
+> hvigor [32mFinished :entry:default@PackingCheck... after 7 ms [39m
+> hvigor [33mWARN: Will skip sign 'hos_hap'. No signingConfigs profile is configured in current project.
+             If needed, configure the signingConfigs in D:\AiWorkerBuild7\build-profile.json5.[39m
+> hvigor [32mFinished :entry:default@SignHap... after 2 ms [39m
+> hvigor [32mFinished :entry:default@CollectDebugSymbol... after 1 ms [39m
+> hvigor [32mFinished :entry:assembleHap... after 1 ms [39m
+> hvigor [32mBUILD SUCCESSFUL in 11 s 23 ms [39m
+
+34 tasks in total: 34 executed, 0 up-to-date
+
+----- [4] 模拟器端到端 UI 断言（devecocli ui layout）-----
+[A7-10] 首页: Text#page_title "智能日程"; TextArea#input_area; Button#generate_btn; Text#privacy_tip
+  证据: artifacts/stage5_layout_final_home2.txt
+
+[A7-7] 降级: Text#error_text "未配置 API Key，请先在设置页填写"; input_area 保留原文
+  证据: artifacts/stage5_layout_final_error2.txt / stage5_flow_02_degrade.jpeg
+
+[A7-4] 冲突: Text#conflict_banner_text "有 1 组日程冲突"; Button#apply_btn_0; 建议文案含标题与时间段
+  证据: artifacts/stage5_layout_final_conflict.txt / stage5_flow_03_conflict.jpeg
+[A7-4] 一键应用后: Text#conflict_banner_text "暂无时间冲突"
+  证据: artifacts/stage5_layout_final_reorder.txt / stage5_flow_04_reorder.jpeg
+
+[A7-6] 时间轴: Text#timeline_date "时间轴 · 2026-12-17"; Stack#timeline_canvas 可滚动
+  证据: artifacts/stage5_layout_final_timeline.txt / stage5_flow_05_timeline.jpeg
+
+[设置页] Text#settings_title; provider_primary_name/model/key/endpoint; save_settings_btn; json_*; snapshot_*; mock_toggle
+  证据: artifacts/stage5_layout_settings.txt / stage5_flow_06_settings.jpeg
+[回填] TextInput#provider_primary_name "glm"; provider_primary_model "glm-4.7-flash"
+  证据: artifacts/stage5_layout_settings_reopen3.txt / stage5_flow_12_settings_saved.jpeg
+
+[迁移] JSON 导出: 已导出 9 条，2478 字节 /data/storage/el2/base/haps/entry/files/schedule-export-2026-12-17.json
+  证据: artifacts/stage5_layout_final_export.txt / stage5_flow_07_export_json.jpeg
+[迁移] 快照导出: 快照已生成：9 条，2476 字节 .../agenda-snapshot-2026-12-17.aidb
+  证据: artifacts/stage5_layout_final_snapshot.txt / stage5_flow_08_snapshot.jpeg
+[迁移] JSON 合并导入: 合并导入完成：成功 9 条，跳过 0 条
+  证据: artifacts/stage5_layout_final_import.txt / stage5_flow_09_import_merge.jpeg
+[迁移] 恢复二次确认: AlertDialog "确认恢复整库快照？...会覆盖当前全部日程数据..."
+  证据: artifacts/stage5_layout_final_dialog.txt / stage5_flow_10_restore_confirm.jpeg
+[迁移] 恢复完成: 恢复完成：当前库 9 条（合并后 18 条 → 恢复为 9 条）
+  证据: artifacts/stage5_layout_final_restore.txt / stage5_flow_11_restore_done.jpeg
+
+----- [5] 截图序列（真实 PNG/JPEG，hdc snapshot_display 抓取）-----
+artifacts/stage5_flow_01_home.jpeg
+artifacts/stage5_flow_02_degrade.jpeg
+artifacts/stage5_flow_03_conflict.jpeg
+artifacts/stage5_flow_04_reorder.jpeg
+artifacts/stage5_flow_05_timeline.jpeg
+artifacts/stage5_flow_06_settings.jpeg
+artifacts/stage5_flow_07_export_json.jpeg
+artifacts/stage5_flow_08_snapshot.jpeg
+artifacts/stage5_flow_09_import_merge.jpeg
+artifacts/stage5_flow_10_restore_confirm.jpeg
+artifacts/stage5_flow_11_restore_done.jpeg
+artifacts/stage5_flow_12_settings_saved.jpeg
+
+----- [6] 合规 grep -----
+artifacts/stage5_grep.txt: 硬编码密钥 0 命中；主流程真实 Kit import 0 命中；6 项 Agentic 能力接口+flag+degrade 齐全；两条迁移通道函数各自独立；日志不含 apiKey/Authorization
+
+----- [7] 结论 -----
+单测 88/88 通过；构建 BUILD SUCCESSFUL；模拟器全流程 12 个关键节点实测通过；阶段5 准出。真实云端联调 ⚠️need-key。

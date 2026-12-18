@@ -1,0 +1,81 @@
+﻿===== 阶段4 测试原始输出汇总 =====
+环境：HarmonyOS NEXT 模拟器 Mate 90 Pro (127.0.0.1:5555)，HarmonyOS 7.0.0(26.0.1)，hvigor 6.26.22，DEVECO_SDK_HOME=D:\Huawei\DevEco Studio\sdk
+时间：2026-12-17
+
+===== 1. 本地单测（hvigorw test --mode module -p module=entry@default -p product=default -p buildMode=debug） =====
+最后一次成功运行原始输出见 artifacts/stage4_algo_test.txt，统计：
+Tests run: 62, Failure: 0, Error: 0, Pass: 62, Ignore: 0
+其中本阶段新增 scheduleAlgoTest 13 条：
+S4-TC01_overlap_true = Success
+S4-TC02_overlap_disjoint_false = Success
+S4-TC03_overlap_missing_end_false = Success
+S4-TC04_overlap_task_type_false = Success
+S4-TC05_detect_conflicts_one_group_moving = Success
+S4-TC06_detect_conflicts_none = Success
+S4-TC07_find_slot_skips_busy_morning = Success
+S4-TC08_find_slot_full_day_null = Success
+S4-TC09_find_slot_within_window = Success
+S4-TC10_end_time_keeps_duration = Success
+S4-TC11_reorder_suggestion_text = Success
+S4-TC12_group_items_five_buckets = Success
+S4-TC13_bucket_done_and_no_time = Success
+回归：阶段1/2/3 既有 49 条用例全部 Success，无失败。
+
+说明：UI 修复（乐观更新 / 列表 revision 重建）后再次尝试执行 hvigorw test，
+被宿主安全删除守卫拦截（[safe-delete][SAFE_DELETE_BULK_CONFIRM_REQUIRED] count=50 threshold=50，scope=turn），
+hvigor 在清理 .test 中间产物时报错，属于环境阻塞；本轮 UI 改动不涉及 ScheduleAlgo/prompt/LlmService 单测覆盖模块。
+证据：.hvigor/outputs/build-logs/build.log 中 2026-12-17T17:02:46 的 safe-delete 记录。
+
+===== 2. [A7-4] 冲突提示 + 重排（UI 实测） =====
+操作：首页点击「载入冲突示例」（预置 14:00-15:30 项目周会、15:00-16:00 客户对齐会）
+layout 断言（artifacts/stage4_layout_conflict_final.txt）：
+  Text#conflict_banner_text "有 1 组日程冲突"
+  Text#reorder_suggestion_0 "建议将「客户对齐会」（15:00–16:00）调整到 11:15–12:15，避开与「项目周会」的时间冲突。"
+  Button#apply_btn_0 "一键应用" clickable
+  Text#conflict_tag_1 "时间冲突"
+截图：artifacts/stage4_conflict.png（真实 PNG，334KB）
+
+点击「一键应用」后：
+layout 断言（artifacts/stage4_layout_reorder_final.txt）：
+  Text#conflict_banner_text "暂无时间冲突"
+DB 断言（hdc sqlite3）：
+  9|客户对齐会|0|2026-12-17T11:15|2026-12-17T12:15|2026-12-17T08:57:09.478Z
+  -> start/end 已改，update_time 非空
+截图：artifacts/stage4_reorder.png（真实 PNG，321KB）
+
+===== 3. [A7-5] 列表五分组 / 勾选 / 删除（UI 实测） =====
+分组 layout（artifacts/stage4_layout_list_final.txt / _final4.txt / stage4_layout_list3.txt）：
+  今天 2 条 / 明天 1 条 / 本周 1 条 / 未来（早前布局含年度复盘、买咖啡豆）/ 已完成 4 条
+截图：artifacts/stage4_list.png（今天+明天）、stage4_list_week.png（明天+本周）、stage4_list_done.png（已完成）
+
+勾选完成：点击「客户对齐会」复选框
+  layout（artifacts/stage4_layout_live2.txt）：今天由 3 条变 2 条，「客户对齐会」移出今天
+  layout（artifacts/stage4_layout_live3.txt）：Row#list_item_2 出现在已完成组
+  DB：id=2 done=1
+删除：点击某条「删除」
+  layout（artifacts/stage4_layout_after_delete.txt）：status_text 由 "已生成 9 条日程" 变 "已生成 8 条日程"，被删条目消失
+  DB 行数 9 -> 8
+
+===== 4. [A7-6] 时间轴（UI 实测） =====
+layout 断言（artifacts/stage4_layout_timeline.txt / _timeline2.txt）：
+  Text#timeline_date "时间轴 · 2026-12-17"
+  Text#hour_label_0 "00:00" ... hour_label_23 "23:00"（每小时刻度）
+  Text#timeline_block_2 "客户对齐会"、timeline_block_3 "需求澄清会"、timeline_block_9 "客户对齐会"（会议块）
+  Text#timeline_marker_7 "提交周报"（任务标记点）
+截图：artifacts/stage4_timeline.png（真实 PNG，253KB）
+
+===== 5. updateTime 落地与旧库迁移 =====
+grep 证据：artifacts/stage4_grep.txt
+  CREATE_TABLE 含 update_time TEXT
+  ADD_UPDATE_TIME_COLUMN = ALTER TABLE schedule_items ADD COLUMN update_time TEXT
+  ensureUpdateTimeColumn 使用 PRAGMA table_info(schedule_items) 幂等检查
+  itemToValues / rowToItem / queryAll / dumpDatabase / export / import / restore 全链路含 update_time
+  updateDone / updateItemTime 写入 new Date().toISOString()
+迁移实测：artifacts/stage4_migration.txt
+  步骤1 DROP COLUMN 后：10 列（id..created_at），8 行
+  步骤2 重启 app 触发 initDb
+  步骤3 再次 PRAGMA：11 列且第 10 列为 update_time，行数仍为 8（旧数据未丢）
+
+===== 6. 构建 =====
+devecocli build -> Build completed successfully (exitCode=0)，日志 artifacts/stage4_build_output.txt
+ArkTS 静态检查：No errors found（Index.ets / ScheduleList.ets / TimelineView.ets）

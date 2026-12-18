@@ -1,0 +1,29 @@
+﻿[0,0,1280,2832]
+  Column#settings_page [0,137,1280,1733]
+    Text#settings_back [56,185,197,284] "返回" clickable
+    Text#settings_title [197,194,337,276] "设置"
+    Scroll [0,312,1280,1733] scrollable
+      Text#provider_section_title [56,340,1224,406] "模型服务配置"
+      Text [56,420,1224,465] "API Key 仅保存在本机偏好设置中，不会写入源码或日志"
+      Text [56,507,1224,560] "主 Provider（自定义）"
+      Button#provider_primary_kind_glm [56,588,332,693] "智谱 GLM" clickable
+      Button#provider_primary_kind_qwen [353,588,630,693] "通义千问" clickable
+      Button#provider_primary_kind_deepseek [651,588,927,693] "DeepSeek" clickable
+      Button#provider_primary_kind_custom [948,588,1224,693] "自定义" clickable
+      Text [56,721,1224,770] "名称"
+      TextInput#provider_primary_name [56,784,1224,924] "custom" clickable longClickable scrollable
+      Text [56,959,1224,1008] "模型（预置下拉，可手填自定义）"
+      Select#provider_primary_model_select [56,1022,1224,1162] clickable
+      Text [56,1197,1224,1246] "模型名（自定义…时手填）"
+      TextInput#provider_primary_model [56,1260,1224,1400] clickable longClickable scrollable
+      Text [56,1435,1224,1484] "API Key"
+      TextInput#provider_primary_key [56,1498,1224,1638] clickable longClickable scrollable
+        Stack [1119,1533,1224,1603] clickable
+      Text [56,1673,1224,1722] "Endpoint"
+devecocli : - Dumping layout…
+所在位置 行:1 字符: 391
++ ... Null; Start-Sleep -Milliseconds 500; devecocli ui layout 2>&1 | Out-F ...
++                                          ~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (- Dumping layout…:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
